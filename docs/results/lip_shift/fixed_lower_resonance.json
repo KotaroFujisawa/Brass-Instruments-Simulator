@@ -1,0 +1,1041 @@
+{
+  "note": {
+    "attack_s": 0.0065,
+    "attack_boost": 0.45,
+    "attack_decay_s": 0.028,
+    "rest_y_m": 8e-05,
+    "trim_m": -0.045,
+    "wave_speed_reserve": 2.6,
+    "lip_parameters": {
+      "width": 0.0145,
+      "thickness": 0.0038,
+      "joint": 0.0078,
+      "rest_x": 0.00185,
+      "mass_product": 6.5,
+      "quality": 3.7
+    },
+    "note": "Bb1",
+    "midi": 34,
+    "target_hz": 58.27047018976124,
+    "valves": [],
+    "lip_frequency_hz": 60.3,
+    "blowing_pressure_pa": 3300
+  },
+  "modes": [
+    "free",
+    "rim"
+  ],
+  "duration_s": 0.48,
+  "sample_rate_hz": 192000,
+  "rim_lip_parameters": {
+    "rim_stiffness_ratio": 8.0,
+    "rim_damping_ratio": 2.0,
+    "rim_preload_m": 0.0002
+  },
+  "lower_fixed_hz": 60.3,
+  "pressures_kpa": [
+    12.0
+  ],
+  "lip_frequencies_hz": [
+    54.0,
+    56.0,
+    58.0
+  ],
+  "trials": [
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "free",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "target",
+      "cup_frequency_hz": 60.57306269508034,
+      "radiated_frequency_hz": 20.154062829453032,
+      "pitch_error_cents": 64.21150462798263,
+      "cup_early_frequency_hz": 20.216141910778784,
+      "cup_periodicity": 1.0011022090911865,
+      "radiated_periodicity": 1.056281506794333,
+      "frequency_change_cents": -7.226886902772726,
+      "cup_rms_pa": 12051.4521484375,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 60.58179775505113,
+          "correlation": 0.999292558090855,
+          "target_lag_correlations": {
+            "T/2": -0.5741002760558024,
+            "T": 0.999292558090855,
+            "2T": 0.9988460282138812,
+            "3T": 0.9990055315162372
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 60.476912903284976,
+          "correlation": 0.9998947185172861,
+          "target_lag_correlations": {
+            "T/2": -0.5519019003970147,
+            "T": 0.9998947185172861,
+            "2T": 0.9997320495715648,
+            "3T": 0.9995828153995683
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 60.72526770383559,
+          "correlation": 0.9284257811177574,
+          "target_lag_correlations": {
+            "T/2": 0.08890453672052724,
+            "T": 0.9284257811177574,
+            "2T": 0.9153983701689206,
+            "3T": 0.9177055993325117
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 60.472303678019394,
+          "correlation": 0.9965206092327323,
+          "target_lag_correlations": {
+            "T/2": 0.07337606206575471,
+            "T": 0.9965206092327323,
+            "2T": 0.9893741866901782,
+            "3T": 0.9851759028255874
+          }
+        }
+      },
+      "radiated_rms_pa": 18.906708363973053,
+      "radiated_spl_db": 119.511718591917,
+      "radiated_harmonics": [],
+      "upper_lip_rms_m": [
+        0.0069212680069717335,
+        0.002262872731621624
+      ],
+      "lower_lip_rms_m": [
+        0.009330748141910622,
+        0.007998564538896143
+      ],
+      "lower_upper_opening_rms_ratio": 3.5346948271210095,
+      "lower_upper_motion_max_delta_m": 0.017560848558787256,
+      "gap_peak_m": 0.020913749001920223,
+      "gap_closed_fraction": 0.26362847222222224,
+      "rim_contact_fraction": 0.0,
+      "rim_force_peak_n": 0.0,
+      "mouthpiece_inflow_mean_m3_s": 0.004134521819073851,
+      "jet_flow_rms_m3_s": 0.0030372494073089783,
+      "swept_flow_rms_m3_s": 0.00028708348760492073,
+      "lip_swept_flow_rms_m3_s": [
+        9.150821253941931e-05,
+        0.00020583488546785185
+      ],
+      "inlet_pressure_residual_pa": 0.0019300257301892998,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 1.1920928955078125e-07,
+      "compute_wall_s": 12.940022199880332,
+      "lip_frequency_hz": 56.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "unstable",
+      "fundamental_hz": 60.472303678019394,
+      "early_fundamental_hz": 60.72526770383559,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 11963.070907001067,
+            "fundamental_hz": 60.581797755079094,
+            "periodicity": 0.9992925580900096,
+            "target_periodicity": 0.9992925580900096,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 15.962951121171802,
+            "fundamental_hz": 60.72526770383559,
+            "periodicity": 0.9284257811177574,
+            "target_periodicity": 0.9284257811177574,
+            "dominant_peak_hz": 242.946224057116,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 12051.451506394522,
+            "fundamental_hz": 60.47691290327831,
+            "periodicity": 0.9998947185173233,
+            "target_periodicity": 0.9998947185173233,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 18.906708363973053,
+            "fundamental_hz": 60.472303678019394,
+            "periodicity": 0.9965206092327323,
+            "target_periodicity": 0.9965206092327323,
+            "dominant_peak_hz": 241.82570097895422,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    },
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "rim",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "target",
+      "cup_frequency_hz": 59.14129610295745,
+      "radiated_frequency_hz": 59.166955384484886,
+      "pitch_error_cents": 26.470795369915017,
+      "cup_early_frequency_hz": 59.12399487294959,
+      "cup_periodicity": 0.999104917049408,
+      "radiated_periodicity": 0.9978756048119469,
+      "frequency_change_cents": 0.22390256792219815,
+      "cup_rms_pa": 12968.7177734375,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 59.14626331689208,
+          "correlation": 0.999893342000678,
+          "target_lag_correlations": {
+            "T/2": -0.6406794176786283,
+            "T": 0.999893342000678,
+            "2T": 0.9997740841160037,
+            "3T": 0.9998620415606867
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 59.163693713680715,
+          "correlation": 0.9999885827171576,
+          "target_lag_correlations": {
+            "T/2": -0.6397139545390155,
+            "T": 0.9999885827171576,
+            "2T": 0.9999806184556558,
+            "3T": 0.9999898209305846
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 59.16062782246375,
+          "correlation": 0.9972032767197795,
+          "target_lag_correlations": {
+            "T/2": 0.03733650040979921,
+            "T": 0.9972032767197795,
+            "2T": 0.9947577955496337,
+            "3T": 0.995703702359167
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 59.16827963193914,
+          "correlation": 0.9998081975316141,
+          "target_lag_correlations": {
+            "T/2": 0.03165064103867207,
+            "T": 0.9998081975316141,
+            "2T": 0.9995417224631892,
+            "3T": 0.999744203406885
+          }
+        }
+      },
+      "radiated_rms_pa": 15.172534345376398,
+      "radiated_spl_db": 117.60056267184632,
+      "radiated_harmonics": [
+        {
+          "order": 1,
+          "frequency_hz": 59.145183528775256,
+          "rms_pa": 3.4581354953208114,
+          "spl_db": 104.75624019929754
+        },
+        {
+          "order": 2,
+          "frequency_hz": 118.32976916946053,
+          "rms_pa": 3.7682599945664945,
+          "spl_db": 105.50221728076218
+        },
+        {
+          "order": 3,
+          "frequency_hz": 177.45692937561546,
+          "rms_pa": 2.5219639394359024,
+          "spl_db": 102.01417753625176
+        },
+        {
+          "order": 4,
+          "frequency_hz": 236.63412954133346,
+          "rms_pa": 5.570020855086362,
+          "spl_db": 108.8965365116742
+        },
+        {
+          "order": 5,
+          "frequency_hz": 295.82290215717825,
+          "rms_pa": 4.348297219540207,
+          "spl_db": 106.74578452267153
+        },
+        {
+          "order": 6,
+          "frequency_hz": 354.97076322772324,
+          "rms_pa": 3.318197926234156,
+          "spl_db": 104.39744583807382
+        },
+        {
+          "order": 7,
+          "frequency_hz": 414.1247751859465,
+          "rms_pa": 4.649220905211191,
+          "spl_db": 107.32700372552512
+        },
+        {
+          "order": 8,
+          "frequency_hz": 473.29669658370034,
+          "rms_pa": 3.318629221338854,
+          "spl_db": 104.3985747454878
+        }
+      ],
+      "upper_lip_rms_m": [
+        0.010387227434044154,
+        0.007883787788207922
+      ],
+      "lower_lip_rms_m": [
+        0.006448551794958369,
+        0.0005036338977541232
+      ],
+      "lower_upper_opening_rms_ratio": 0.06388222403797161,
+      "lower_upper_motion_max_delta_m": 0.016331406048266217,
+      "gap_peak_m": 0.016994864941807464,
+      "gap_closed_fraction": 0.3190104166666667,
+      "rim_contact_fraction": 0.9585503472222222,
+      "rim_force_peak_n": 5.7364115715026855,
+      "mouthpiece_inflow_mean_m3_s": 0.0025728183332319075,
+      "jet_flow_rms_m3_s": 0.002165436644308102,
+      "swept_flow_rms_m3_s": 0.00029643932476700497,
+      "lip_swept_flow_rms_m3_s": [
+        0.00020067335335620073,
+        0.00012581677923975224
+      ],
+      "inlet_pressure_residual_pa": 0.002174123833356134,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 8.940696716308594e-08,
+      "compute_wall_s": 13.31141410022974,
+      "lip_frequency_hz": 56.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "target",
+      "fundamental_hz": 59.16827963193914,
+      "early_fundamental_hz": 59.16062782246375,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 12967.156151490843,
+            "fundamental_hz": 59.146263316891975,
+            "periodicity": 0.9998933420006768,
+            "target_periodicity": 0.9998933420006768,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 15.205977169351165,
+            "fundamental_hz": 59.16062782246375,
+            "periodicity": 0.9972032767197795,
+            "target_periodicity": 0.9972032767197795,
+            "dominant_peak_hz": 236.59194259457269,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 12968.718319741396,
+            "fundamental_hz": 59.16369371368036,
+            "periodicity": 0.9999885827171554,
+            "target_periodicity": 0.9999885827171554,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 15.172534345376398,
+            "fundamental_hz": 59.16827963193914,
+            "periodicity": 0.9998081975316141,
+            "target_periodicity": 0.9998081975316141,
+            "dominant_peak_hz": 236.63522441563103,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    },
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "free",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "unstable",
+      "cup_frequency_hz": 60.99942947286333,
+      "radiated_frequency_hz": 60.80663387535954,
+      "pitch_error_cents": null,
+      "cup_early_frequency_hz": 60.111770322930205,
+      "cup_periodicity": 0.9869800806045532,
+      "radiated_periodicity": 0.8557927529040992,
+      "frequency_change_cents": null,
+      "cup_rms_pa": 11546.91796875,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 60.086739964974306,
+          "correlation": 0.9989339226825958,
+          "target_lag_correlations": {
+            "T/2": -0.5693052997042951,
+            "T": 0.9989339226825958,
+            "2T": 0.9981241420864039,
+            "3T": 0.9980741971617206
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 60.94062262133046,
+          "correlation": 0.9972059362507777,
+          "target_lag_correlations": {
+            "T/2": -0.5589103814414818,
+            "T": 0.9970172143554336,
+            "2T": 0.9898297059538891,
+            "3T": 0.9816638138616953
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 60.16126218441147,
+          "correlation": 0.9527891696868044,
+          "target_lag_correlations": {
+            "T/2": 0.05421062901522899,
+            "T": 0.9527891696868044,
+            "2T": 0.9052474874010765,
+            "3T": 0.8698847335345891
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 60.8093299085235,
+          "correlation": 0.8863987077614716,
+          "target_lag_correlations": {
+            "T/2": 0.0840554321092272,
+            "T": 0.8863987077614716,
+            "2T": 0.6954540412480873,
+            "3T": 0.5400121291781013
+          }
+        }
+      },
+      "radiated_rms_pa": 17.224980642154986,
+      "radiated_spl_db": 118.70257493690872,
+      "radiated_harmonics": [
+        {
+          "order": 1,
+          "frequency_hz": 61.09221113829789,
+          "rms_pa": 3.6158115295386644,
+          "spl_db": 105.14351579151179
+        },
+        {
+          "order": 2,
+          "frequency_hz": 122.11490021758388,
+          "rms_pa": 5.2038822503515245,
+          "spl_db": 108.30594930876526
+        },
+        {
+          "order": 3,
+          "frequency_hz": 182.82239996363901,
+          "rms_pa": 3.6650317596781137,
+          "spl_db": 105.26095493498467
+        },
+        {
+          "order": 4,
+          "frequency_hz": 243.97458447525864,
+          "rms_pa": 6.577999892151186,
+          "spl_db": 110.34127732724463
+        },
+        {
+          "order": 5,
+          "frequency_hz": 305.02769677103134,
+          "rms_pa": 4.826766312317573,
+          "spl_db": 107.6525255463023
+        },
+        {
+          "order": 6,
+          "frequency_hz": 365.4680635083675,
+          "rms_pa": 3.3184542317022045,
+          "spl_db": 104.39811673085445
+        },
+        {
+          "order": 7,
+          "frequency_hz": 426.92727426095274,
+          "rms_pa": 2.925219872794692,
+          "spl_db": 103.3025703904871
+        },
+        {
+          "order": 8,
+          "frequency_hz": 488.1831496426814,
+          "rms_pa": 1.5343774845201579,
+          "spl_db": 97.6980444273033
+        }
+      ],
+      "upper_lip_rms_m": [
+        0.0037391090283142793,
+        0.004234779295524992
+      ],
+      "lower_lip_rms_m": [
+        0.01289028931228208,
+        0.0098835864802377
+      ],
+      "lower_upper_opening_rms_ratio": 2.333908284354266,
+      "lower_upper_motion_max_delta_m": 0.029290306847542524,
+      "gap_peak_m": 0.021978546865284443,
+      "gap_closed_fraction": 0.269140625,
+      "rim_contact_fraction": 0.0,
+      "rim_force_peak_n": 0.0,
+      "mouthpiece_inflow_mean_m3_s": 0.004463921604581679,
+      "jet_flow_rms_m3_s": 0.00307061774457397,
+      "swept_flow_rms_m3_s": 0.0003452491351722073,
+      "lip_swept_flow_rms_m3_s": [
+        6.825634780423153e-05,
+        0.00032484635501602255
+      ],
+      "inlet_pressure_residual_pa": 0.0019355209842615295,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 8.940696716308594e-08,
+      "compute_wall_s": 12.961718900129199,
+      "lip_frequency_hz": 54.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "other",
+      "fundamental_hz": null,
+      "early_fundamental_hz": 60.16126218441147,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 12476.29769050063,
+            "fundamental_hz": 60.08673996496946,
+            "periodicity": 0.9989339226827859,
+            "target_periodicity": 0.9989339226827859,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 20.229172940003977,
+            "fundamental_hz": 60.16126218441147,
+            "periodicity": 0.9527891696868044,
+            "target_periodicity": 0.9527891696868044,
+            "dominant_peak_hz": 240.69368514030427,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 11546.917844749543,
+            "fundamental_hz": 60.94062262132293,
+            "periodicity": 0.9972059362507397,
+            "target_periodicity": 0.9970172143554267,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 17.224980642154986,
+            "fundamental_hz": null,
+            "periodicity": null,
+            "target_periodicity": 0.8863987077614716,
+            "dominant_peak_hz": 243.97592690998687,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    },
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "rim",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "target",
+      "cup_frequency_hz": 58.19244556148834,
+      "radiated_frequency_hz": 58.207259562406875,
+      "pitch_error_cents": -1.894528862052179,
+      "cup_early_frequency_hz": 58.191539379096454,
+      "cup_periodicity": 1.0000649690628052,
+      "radiated_periodicity": 0.9992679173247437,
+      "frequency_change_cents": -0.21805457817235596,
+      "cup_rms_pa": 13856.513671875,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 58.21007892494767,
+          "correlation": 0.9998986553251897,
+          "target_lag_correlations": {
+            "T/2": -0.5858209312118063,
+            "T": 0.9998986553251897,
+            "2T": 0.9999626043593437,
+            "3T": 0.9999155784553208
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 58.208832904790484,
+          "correlation": 0.9999965156574262,
+          "target_lag_correlations": {
+            "T/2": -0.5856955087735287,
+            "T": 0.9999965156574262,
+            "2T": 0.9999983862153473,
+            "3T": 0.9999973248103995
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 58.21407015499921,
+          "correlation": 0.997573285094962,
+          "target_lag_correlations": {
+            "T/2": 0.04945779213698699,
+            "T": 0.997573285094962,
+            "2T": 0.9964619522700984,
+            "3T": 0.9973977370883939
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 58.20673836462911,
+          "correlation": 0.9998862928608315,
+          "target_lag_correlations": {
+            "T/2": 0.04781478038277426,
+            "T": 0.9998862928608315,
+            "2T": 0.9998543852036978,
+            "3T": 0.999900484762172
+          }
+        }
+      },
+      "radiated_rms_pa": 11.823108250823145,
+      "radiated_spl_db": 115.43403340565217,
+      "radiated_harmonics": [
+        {
+          "order": 1,
+          "frequency_hz": 58.220496812530556,
+          "rms_pa": 3.398345038528249,
+          "spl_db": 104.60474951217464
+        },
+        {
+          "order": 2,
+          "frequency_hz": 116.42867356892351,
+          "rms_pa": 3.4926559508007435,
+          "spl_db": 104.84251622530869
+        },
+        {
+          "order": 3,
+          "frequency_hz": 174.6448359897683,
+          "rms_pa": 1.6367910119250915,
+          "spl_db": 98.25926471757604
+        },
+        {
+          "order": 4,
+          "frequency_hz": 232.84601232349283,
+          "rms_pa": 4.901244692318855,
+          "spl_db": 107.78552778672238
+        },
+        {
+          "order": 5,
+          "frequency_hz": 291.0640213677337,
+          "rms_pa": 3.9087252933496854,
+          "spl_db": 105.82010306929918
+        },
+        {
+          "order": 6,
+          "frequency_hz": 349.225951688122,
+          "rms_pa": 2.3794143213901626,
+          "spl_db": 101.50880151112727
+        },
+        {
+          "order": 7,
+          "frequency_hz": 407.4839811964619,
+          "rms_pa": 3.1092320209967035,
+          "spl_db": 103.83246272107883
+        },
+        {
+          "order": 8,
+          "frequency_hz": 465.68366037106944,
+          "rms_pa": 2.5897574958943115,
+          "spl_db": 102.24458206235494
+        }
+      ],
+      "upper_lip_rms_m": [
+        0.011818675394352064,
+        0.008828830469150718
+      ],
+      "lower_lip_rms_m": [
+        0.005871055995709111,
+        0.0007560321640633703
+      ],
+      "lower_upper_opening_rms_ratio": 0.08563219859131538,
+      "lower_upper_motion_max_delta_m": 0.017395489296177402,
+      "gap_peak_m": 0.01826391668873839,
+      "gap_closed_fraction": 0.32005208333333335,
+      "rim_contact_fraction": 0.9100694444444445,
+      "rim_force_peak_n": 8.079155921936035,
+      "mouthpiece_inflow_mean_m3_s": 0.0020287940395774407,
+      "jet_flow_rms_m3_s": 0.001486186946841785,
+      "swept_flow_rms_m3_s": 0.0003007415030800009,
+      "lip_swept_flow_rms_m3_s": [
+        0.00023962980048139145,
+        0.00011542865891949132
+      ],
+      "inlet_pressure_residual_pa": 0.0019418760164739979,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 7.450580596923828e-08,
+      "compute_wall_s": 13.358106299769133,
+      "lip_frequency_hz": 54.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "target",
+      "fundamental_hz": 58.20673836462911,
+      "early_fundamental_hz": 58.21407015499921,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 13860.467861032626,
+            "fundamental_hz": 58.210078924947894,
+            "periodicity": 0.999898655325178,
+            "target_periodicity": 0.999898655325178,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 11.776588121423751,
+            "fundamental_hz": 58.21407015499921,
+            "periodicity": 0.997573285094962,
+            "target_periodicity": 0.997573285094962,
+            "dominant_peak_hz": 232.80891600442257,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 13856.51295193138,
+            "fundamental_hz": 58.20883290479082,
+            "periodicity": 0.9999965156574182,
+            "target_periodicity": 0.9999965156574182,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 11.823108250823145,
+            "fundamental_hz": 58.20673836462911,
+            "periodicity": 0.9998862928608315,
+            "target_periodicity": 0.9998862928608315,
+            "dominant_peak_hz": 232.84664510880162,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    },
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "free",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "unstable",
+      "cup_frequency_hz": 60.68452773622129,
+      "radiated_frequency_hz": 60.74860096299997,
+      "pitch_error_cents": 72.14874714193448,
+      "cup_early_frequency_hz": 20.250310273842334,
+      "cup_periodicity": 0.9965441823005676,
+      "radiated_periodicity": 0.9981439803105515,
+      "frequency_change_cents": 1900.7787394168768,
+      "cup_rms_pa": 11608.3408203125,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 60.736358984865554,
+          "correlation": 0.9983950326768726,
+          "target_lag_correlations": {
+            "T/2": -0.5752075551584471,
+            "T": 0.9983950326768726,
+            "2T": 0.9979206762756904,
+            "3T": 0.9993658261762357
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 60.7350971892424,
+          "correlation": 0.9999793143814751,
+          "target_lag_correlations": {
+            "T/2": -0.5565881857198801,
+            "T": 0.9999793143814751,
+            "2T": 0.9999641923838785,
+            "3T": 0.9999692216693675
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 20.263826433892177,
+          "correlation": 0.9638318244804694,
+          "target_lag_correlations": {
+            "T/2": 0.08657186774754139,
+            "T": 0.8935572876688934,
+            "2T": 0.9040162835239749,
+            "3T": 0.9638318244804694
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 60.75018945587998,
+          "correlation": 0.9989724327969081,
+          "target_lag_correlations": {
+            "T/2": 0.09407203712518102,
+            "T": 0.9989724327969081,
+            "2T": 0.9979369204652627,
+            "3T": 0.9966991002337471
+          }
+        }
+      },
+      "radiated_rms_pa": 16.317164007116503,
+      "radiated_spl_db": 118.23229366148978,
+      "radiated_harmonics": [],
+      "upper_lip_rms_m": [
+        0.006370656437975433,
+        0.0022994710191642813
+      ],
+      "lower_lip_rms_m": [
+        0.00914009304605987,
+        0.006346712697244767
+      ],
+      "lower_upper_opening_rms_ratio": 2.760075097424543,
+      "lower_upper_motion_max_delta_m": 0.007209890987724066,
+      "gap_peak_m": 0.02019607089459896,
+      "gap_closed_fraction": 0.26006944444444446,
+      "rim_contact_fraction": 0.0,
+      "rim_force_peak_n": 0.0,
+      "mouthpiece_inflow_mean_m3_s": 0.004231412894217909,
+      "jet_flow_rms_m3_s": 0.00311271402819,
+      "swept_flow_rms_m3_s": 0.0002562495136714849,
+      "lip_swept_flow_rms_m3_s": [
+        9.09742403709137e-05,
+        0.0001663993819221651
+      ],
+      "inlet_pressure_residual_pa": 0.001952584253558598,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 8.940696716308594e-08,
+      "compute_wall_s": 12.898989199660718,
+      "lip_frequency_hz": 58.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "unstable",
+      "fundamental_hz": 60.75018945587998,
+      "early_fundamental_hz": 20.263826433892177,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 11864.881216741003,
+            "fundamental_hz": 60.73635898486988,
+            "periodicity": 0.9983950326772529,
+            "target_periodicity": 0.9983950326772529,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 16.73632863962861,
+            "fundamental_hz": 20.263826433892177,
+            "periodicity": 0.9638318244804694,
+            "target_periodicity": 0.8935572876688934,
+            "dominant_peak_hz": 243.16337097968253,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 11608.340702915637,
+            "fundamental_hz": 60.73509718924284,
+            "periodicity": 0.9999793143814857,
+            "target_periodicity": 0.9999793143814857,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 16.317164007116503,
+            "fundamental_hz": 60.75018945587998,
+            "periodicity": 0.9989724327969081,
+            "target_periodicity": 0.9989724327969081,
+            "dominant_peak_hz": 243.017076675051,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    },
+    {
+      "note": "Bb1",
+      "lower_lip_mode": "rim",
+      "blowing_pressure_pa": 12000.0,
+      "target_hz": 58.27047018976124,
+      "outcome": "target",
+      "cup_frequency_hz": 20.05745625489684,
+      "radiated_frequency_hz": 20.05731546541993,
+      "pitch_error_cents": 55.595116285167464,
+      "cup_early_frequency_hz": 60.16615407355151,
+      "cup_periodicity": 1.0265772342681885,
+      "radiated_periodicity": 1.0555189616598653,
+      "frequency_change_cents": -0.014465865267023184,
+      "cup_rms_pa": 12238.0517578125,
+      "overlap_normalized_period": {
+        "cup_early": {
+          "frequency_hz": 60.1748346794681,
+          "correlation": 0.9999302199396818,
+          "target_lag_correlations": {
+            "T/2": -0.6954083940206793,
+            "T": 0.9999302199396818,
+            "2T": 0.9999062130609104,
+            "3T": 0.999953026086736
+          }
+        },
+        "cup_late": {
+          "frequency_hz": 60.16788602546191,
+          "correlation": 0.9999968848894388,
+          "target_lag_correlations": {
+            "T/2": -0.7039115733510181,
+            "T": 0.9999968848894388,
+            "2T": 0.9999955458680747,
+            "3T": 0.9999962346474812
+          }
+        },
+        "radiation_early": {
+          "frequency_hz": 60.17258226780345,
+          "correlation": 0.9989885108644766,
+          "target_lag_correlations": {
+            "T/2": 0.052591009355932326,
+            "T": 0.9989885108644766,
+            "2T": 0.9993390949952913,
+            "3T": 0.9996902523396068
+          }
+        },
+        "radiation_late": {
+          "frequency_hz": 60.172079479152956,
+          "correlation": 0.9999672498792965,
+          "target_lag_correlations": {
+            "T/2": 0.050047471378963516,
+            "T": 0.9999672498792965,
+            "2T": 0.9999100602754007,
+            "3T": 0.9998668766498375
+          }
+        }
+      },
+      "radiated_rms_pa": 21.053975800835538,
+      "radiated_spl_db": 120.44608247525915,
+      "radiated_harmonics": [],
+      "upper_lip_rms_m": [
+        0.009154249352217507,
+        0.007013507927745264
+      ],
+      "lower_lip_rms_m": [
+        0.006647048012942283,
+        0.00036827296152580803
+      ],
+      "lower_upper_opening_rms_ratio": 0.052509096064314593,
+      "lower_upper_motion_max_delta_m": 0.014836005866527557,
+      "gap_peak_m": 0.015441500814631581,
+      "gap_closed_fraction": 0.3343315972222222,
+      "rim_contact_fraction": 0.9555121527777778,
+      "rim_force_peak_n": 4.62603235244751,
+      "mouthpiece_inflow_mean_m3_s": 0.003191202345314221,
+      "jet_flow_rms_m3_s": 0.0028497544978100136,
+      "swept_flow_rms_m3_s": 0.00028195086822797806,
+      "lip_swept_flow_rms_m3_s": [
+        0.00016489088032265275,
+        0.00013495823097770565
+      ],
+      "inlet_pressure_residual_pa": 0.0019802937299573387,
+      "comparison_window_s": [
+        0.35,
+        0.47
+      ],
+      "previous_window_s": [
+        0.22999999999999998,
+        0.35
+      ],
+      "time_step_s": 6.510416666666666e-07,
+      "steps": 737280,
+      "reconstruction_fallbacks": 0,
+      "bell_flux_residual_m3_s": 8.940696716308594e-08,
+      "compute_wall_s": 13.317317499779165,
+      "lip_frequency_hz": 58.0,
+      "source": "nonlinear GPU",
+      "cfl": 0.5,
+      "wave_speed_reserve": 2.6,
+      "solver_retries": [],
+      "legacy_outcome": "unstable",
+      "fundamental_hz": 60.172079479152956,
+      "early_fundamental_hz": 60.17258226780345,
+      "sustained_windows": {
+        "early": {
+          "cup": {
+            "rms_pa": 11890.212810535415,
+            "fundamental_hz": 60.17483467947051,
+            "periodicity": 0.9999302199396776,
+            "target_periodicity": 0.9999302199396776,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 19.970843676702906,
+            "fundamental_hz": 60.17258226780345,
+            "periodicity": 0.9989885108644766,
+            "target_periodicity": 0.9989885108644766,
+            "dominant_peak_hz": 240.65234850920254,
+            "rejected_subharmonics": []
+          }
+        },
+        "late": {
+          "cup": {
+            "rms_pa": 12238.052333679729,
+            "fundamental_hz": 60.167886025462124,
+            "periodicity": 0.9999968848894041,
+            "target_periodicity": 0.9999968848894041,
+            "dominant_peak_hz": null,
+            "rejected_subharmonics": []
+          },
+          "radiation": {
+            "rms_pa": 21.053975800835538,
+            "fundamental_hz": 60.172079479152956,
+            "periodicity": 0.9999672498792965,
+            "target_periodicity": 0.9999672498792965,
+            "dominant_peak_hz": 240.68394580227513,
+            "rejected_subharmonics": []
+          }
+        }
+      }
+    }
+  ],
+  "gpu": "NVIDIA RTX 2000 Ada Generation",
+  "cell_count": 2416
+}

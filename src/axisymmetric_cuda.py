@@ -1,5 +1,6 @@
 """CUDA Driver + NVRTC host code. The timestep graph remains on the device."""
 import ctypes as ct
+import math
 import os
 from pathlib import Path
 import sys
@@ -17,7 +18,10 @@ class Config(ct.Structure):
         ('filters_b',ct.c_float*5),('filters_w',ct.c_float*5)]+[
         (key,ct.c_double) for key in ('lip_hz','force','rest_y','hold','attack','release',
             'lip_width','lip_thickness','lip_joint','lip_rest_x','lip_mass_product','lip_cup_area','lip_q',
-            'attack_boost','attack_decay','lip_gap_frequency_ratio','lip_gap_cubic_per_m2')]
+            'attack_boost','attack_decay','lip_gap_frequency_ratio','lip_gap_cubic_per_m2')]+[
+        ('lower_lip_mode',INT),('trace_columns',INT)]+[
+        (key,ct.c_double) for key in ('lower_frequency_ratio','lower_mass_ratio','lower_q',
+            'rim_stiffness_ratio','rim_damping_ratio','rim_preload_m')]
 
 
 TRUMPET_LIPS = dict(width=.007, thickness=.002, joint=.004, rest_x=.001,
@@ -25,6 +29,31 @@ TRUMPET_LIPS = dict(width=.007, thickness=.002, joint=.004, rest_x=.001,
 TONEHOLE = np.dtype([('start','i4'),('stop','i4'),('area','f4'),
                      ('transition','f4',(4,)),('hold','f4',(2,)),('ramp','f4',(2,))],align=True)
 HOLE_RADIATION_RESISTANCE = .61**2/.25
+LOWER_LIP_MODES = {'free':1,'rim':2,'fixed':3}
+LOWER_LIP_DEFAULTS = dict(frequency_ratio=1.,mass_ratio=1.,rim_stiffness_ratio=8.,
+                          rim_damping_ratio=2.,rim_preload_m=.0002)
+
+
+def pack_lower_lip(lower_lip, upper_quality):
+    """Validate and pack the optional lower-lip mechanics in Config field order."""
+    if lower_lip is None:
+        return 0, (0.,)*6
+    coefficients = LOWER_LIP_DEFAULTS | {'quality':upper_quality}
+    parameters = dict(lower_lip)
+    name = parameters.pop('mode','free')
+    if name not in LOWER_LIP_MODES:
+        raise ValueError("Lower lip mode must be 'free', 'rim', or 'fixed'.")
+    if unknown := parameters.keys() - coefficients.keys():
+        raise ValueError(f'Unknown lower-lip parameters: {", ".join(sorted(unknown))}.')
+    coefficients.update(parameters)
+    order = ('frequency_ratio','mass_ratio','quality','rim_stiffness_ratio',
+             'rim_damping_ratio','rim_preload_m')
+    values = tuple(float(coefficients[key]) for key in order)
+    if (not all(math.isfinite(value) for value in values) or
+            min(values[:4])<=0. or min(values[4:])<0.):
+        raise ValueError('Lower-lip frequency, mass, quality, and rim stiffness must be positive. '
+                         'Rim damping and preload must be nonnegative, and all must be finite.')
+    return LOWER_LIP_MODES[name], values
 
 
 def discretize_radiation(A, B, step):
@@ -204,7 +233,8 @@ class Run:
                  hold=None, attack=.045, release=.065, mode=0, feedback=True, lip_parameters=None,
                  attack_boost=0., attack_decay=.024, thermoviscous=False, radiation_order=1,
                  reservoir_inflow=False, exterior_load=None, record_bell=False, record_toneholes=False,
-                 initial=None, trace_fs=192000, cfl=.73, guard=1.58, chunk=256):
+                 initial=None, trace_fs=192000, cfl=.73, guard=1.58, chunk=256,
+                 lower_lip=None):
         self.device=device;self.mesh=mesh;self.trace_fs=trace_fs
         self.chunk=chunk
         mesh_cells,faces=mesh['cells'],mesh['faces']
@@ -219,6 +249,10 @@ class Run:
         if attack<=0 or attack_boost<0 or attack_decay<=0:
             raise ValueError('Attack time and decay must be positive, and the pressure boost nonnegative.')
         lips = TRUMPET_LIPS if lip_parameters is None else TRUMPET_LIPS | lip_parameters
+        lower_mode, lower_parameters = pack_lower_lip(lower_lip,lips['quality'])
+        if lower_mode and mode!=0:
+            raise ValueError('Two-lip mechanics require the coupled lip boundary (mode=0).')
+        self.trace_columns = 16 if lower_mode else 11
         if radiation_order not in (1,2):
             raise ValueError('Radiation filter order must be 1 or 2.')
         if thermoviscous:
@@ -248,7 +282,8 @@ class Run:
                       mesh['radius'][-1],guard,viscous_dc,(ct.c_float*5)(*(-np.expm1(-theta*self.dt))),
                       (ct.c_float*5)(*(weights*self.dt)),lip_hz,pressure,rest_y,hold,attack,release,
                       *(lips[key] for key in TRUMPET_LIPS),attack_boost,attack_decay,
-                      lips.get('gap_frequency_ratio',1.),lips.get('gap_cubic_per_m2',0.))
+                      lips.get('gap_frequency_ratio',1.),lips.get('gap_cubic_per_m2',0.),
+                      lower_mode,self.trace_columns,*lower_parameters)
         self.buffers=[]
         self.stream=PTR();device.call('cuStreamCreate',ct.byref(self.stream),1)
         self.graph=PTR();self.executable=PTR()
@@ -261,9 +296,14 @@ class Run:
         self.loss_coefficients=self.upload(loss_coefficients.astype('f4'))
         self.config=self.upload(np.frombuffer(bytes(config),dtype='u1'))
         self.clock=self.upload(np.zeros(4,dtype='i4'))
-        boundary=np.zeros(15,dtype='f8');boundary[:4]=[lips['rest_x'],rest_y,lips['rest_x'],rest_y]
+        # Lower state follows the original 15 double-sized slots, including
+        # the bell's eight packed single-precision fields.
+        boundary=np.zeros(22,dtype='f8')
+        lip_rest = [lips['rest_x'],rest_y,lips['rest_x'],rest_y]
+        boundary[:4] = lip_rest
+        boundary[15:19] = lip_rest
         self.boundary=self.upload(boundary)
-        self.trace=self.upload(np.zeros((self.records,11),dtype='f4'))
+        self.trace=self.upload(np.zeros((self.records,self.trace_columns),dtype='f4'))
         self.exterior_coefficients=self.upload(exterior_coefficients)
         self.exterior_state=self.upload(np.zeros(max(1,2*radiation_states+radiation_modes),'f4'))
         self.bell_trace=self.upload(np.zeros((self.records,bell_rings) if record_bell else (1,),'f4'))
@@ -325,7 +365,13 @@ class Run:
         return self.download(self.state,(len(self.mesh['cells']),4),'f4')
 
     def history(self):
-        return self.download(self.trace,(self.records,11),'f4')[:self.progress//self.stride]
+        """Return the legacy trace, with lower-lip diagnostics appended when enabled.
+
+        The optional columns 11–15 are lower axial position, lower opening
+        coordinate (both metres), compressive rim force (N), and upper and lower
+        swept flows (m³/s). Add columns 3 and 12 for the signed lip opening.
+        """
+        return self.download(self.trace,(self.records,self.trace_columns),'f4')[:self.progress//self.stride]
 
     def bell_history(self):
         """Axial velocity at each bell face in m/s, from axis to rim."""

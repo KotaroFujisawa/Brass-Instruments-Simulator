@@ -19,6 +19,8 @@
 - [Conn 8Hトロンボーンと吹奏圧・アタックの比較](TROMBONE_MODEL.md)
 - [E♭テナーホルン（アルトホルン）](TENOR_HORN_MODEL.md)
 - [BB♭コントラバス・チューバ](TUBA_MODEL.md)
+- [BB♭チューバの上下唇と下唇のリム接触](LIP_SHIFT_MODEL.md)
+- [ペダルB♭1の強奏時の発音範囲](TUBA_FF_SWEEP.md)
 - [C管セルパンの管形状、運指と音程](SERPENT_MODEL.md)
 - [ユーフォニアムとB♭管オフィクレイド](EUPHONIUM_OPHICLEIDE_MODEL.md)
 - [F/B♭ダブルホルンの運指、管形状とベル放射](DOUBLE_HORN_MODEL.md)
