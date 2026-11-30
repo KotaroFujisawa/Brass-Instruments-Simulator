@@ -22,13 +22,20 @@ struct Config {
     double lip_width,lip_thickness,lip_joint,lip_rest_x,lip_mass_product,lip_cup_area,lip_q;
     double attack_boost,attack_decay;
     double lip_gap_frequency_ratio,lip_gap_cubic_per_m2;
+    int lower_lip_mode,trace_columns;
+    double lower_frequency_ratio,lower_mass_ratio,lower_q;
+    double rim_stiffness_ratio,rim_damping_ratio,rim_preload_m;
 };
 struct Clock { int step, error, fallback, pad; };
 struct Boundary {
     double x,y,xpast,ypast,p,plip,ua,ul,old_ua,pm,in_h;
     float bell_memory,bell_predict,bell_derivative,bell_flux,bell_p;
     float bell_speed,bell_speed_predict,bell_speed_derivative;
+    double lower_x,lower_y,lower_xpast,lower_ypast;
+    double rim_force,upper_ul,lower_ul;
 };
+static_assert(sizeof(Config)==312, "Host Config allocation must match");
+static_assert(sizeof(Boundary)==22*sizeof(double), "Host Boundary allocation must match");
 
 constexpr float GAMMA=1.4f, P0=1.f/GAMMA, E0=P0/.4f;
 constexpr double C0=343., RHO0=1.2, PUNIT=RHO0*C0*C0;
@@ -129,8 +136,7 @@ __device__ Vec open_face(Vec inside,float p,float u,bool inflow) {
     return physical_flux(face,p,u,1.f,0.f);
 }
 
-__device__ void step_lips(Boundary* b,const Config* c,double t) {
-    double w=c->lip_width, thickness=c->lip_thickness, joint=c->lip_joint, xeq=c->lip_rest_x;
+__device__ double blowing_pressure(const Config* c,double t) {
     double envelope=1.;
     if(t<c->attack) envelope=.5-.5*cos(3.141592653589793*t/c->attack);
     else if(t>c->hold) envelope=.5+.5*cos(3.141592653589793*fmin(1.,(t-c->hold)/c->release));
@@ -138,7 +144,12 @@ __device__ void step_lips(Boundary* b,const Config* c,double t) {
         double decay_phase=fmax(0.,t-c->attack)/c->attack_decay;
         envelope*=1.+.5*c->attack_boost*(1.+cos(3.141592653589793*decay_phase));
     }
-    b->pm=c->force*envelope;
+    return c->force*envelope;
+}
+
+__device__ void step_lips(Boundary* b,const Config* c,double t) {
+    double w=c->lip_width, thickness=c->lip_thickness, joint=c->lip_joint, xeq=c->lip_rest_x;
+    b->pm=blowing_pressure(c,t);
     double omega=6.283185307179586*c->lip_hz, dt=c->dt, inv_mass=omega*omega/(c->lip_mass_product*c->lip_hz);
     double stiff=omega*omega, damping=omega/(b->y>0. ? c->lip_q : .5);
     double gap_omega=omega*c->lip_gap_frequency_ratio;
@@ -155,10 +166,74 @@ __device__ void step_lips(Boundary* b,const Config* c,double t) {
     b->old_ua=b->ua;
 }
 
+struct LipMotion { double x,y,swept; };
+
+__device__ LipMotion advance_lip(const Config* c,double x,double y,double xpast,double ypast,
+                              double omega,double inv_mass,double q,double opening,
+                              double pressure_difference,double gap_pressure,double contact_acceleration) {
+    // The normal coordinates point away from the gap for both lips.
+    double dt=c->dt, w=c->lip_width, joint=c->lip_joint, thickness=c->lip_thickness;
+    double damping=omega/(opening>0. ? q : .5);
+    double gap_omega=omega*c->lip_gap_frequency_ratio, gap_stiff=gap_omega*gap_omega;
+    double gap_damping=damping*c->lip_gap_frequency_ratio;
+    double displacement=y-c->rest_y;
+    double ax=2*w*inv_mass*pressure_difference*(joint-y)-omega*omega*(x-c->lip_rest_x);
+    double ay=2*w*inv_mass*(pressure_difference*x+thickness*gap_pressure)
+             -gap_stiff*displacement*(1.+c->lip_gap_cubic_per_m2*displacement*displacement);
+    ay+=contact_acceleration;
+    double xn=(2*x-(1-damping*dt/2)*xpast+dt*dt*ax)/(1+damping*dt/2);
+    double yn=(2*y-(1-gap_damping*dt/2)*ypast+dt*dt*ay)/(1+gap_damping*dt/2);
+    double swept=w*(x*(yn-ypast)-(y-joint)*(xn-xpast))/(2*dt);
+    return {xn,yn,swept};
+}
+
+__device__ void step_two_lips(Boundary* b,const Config* c,double t) {
+    double omega=6.283185307179586*c->lip_hz;
+    double inv_mass=omega*omega/(c->lip_mass_product*c->lip_hz);
+    double opening=b->y+b->lower_y;
+    double gap_omega=omega*c->lip_gap_frequency_ratio, gap_stiff=gap_omega*gap_omega;
+    // Both lips feel the same opening force in their mirrored coordinates.
+    // With equal lip masses this reduces to the legacy closure penalty.
+    double collision=opening<0. ? -3*gap_stiff*opening : 0.;
+    b->pm=blowing_pressure(c,t);
+    double delta_p=b->pm-b->p;
+    LipMotion upper=advance_lip(c,b->x,b->y,b->xpast,b->ypast,omega,inv_mass,
+                                c->lip_q,opening,delta_p,b->plip,collision);
+    LipMotion lower={c->lip_rest_x,c->rest_y,0.};
+    b->rim_force=0.;
+    if(c->lower_lip_mode!=3) {
+        double lower_omega=omega*c->lower_frequency_ratio, lower_inv_mass=inv_mass/c->lower_mass_ratio;
+        double rim_acceleration=0.;
+        if(c->lower_lip_mode==2) {
+            // A one-sided spring-dashpot acts only in compression. An equal
+            // static load maintains the chosen rest opening under preload.
+            double normal_omega=lower_omega*c->lip_gap_frequency_ratio;
+            double rim_stiffness=c->rim_stiffness_ratio*normal_omega*normal_omega;
+            double rim_damping=c->rim_damping_ratio*normal_omega;
+            double penetration=b->lower_y-c->rest_y+c->rim_preload_m;
+            double velocity=(b->lower_y-b->lower_ypast)/c->dt;
+            double contact=penetration>0. ? fmax(0.,rim_stiffness*penetration+rim_damping*velocity) : 0.;
+            b->rim_force=contact/lower_inv_mass;
+            rim_acceleration=rim_stiffness*c->rim_preload_m-contact;
+        }
+        lower=advance_lip(c,b->lower_x,b->lower_y,b->lower_xpast,b->lower_ypast,lower_omega,
+                          lower_inv_mass,c->lower_q,opening,delta_p,b->plip,
+                          collision/c->lower_mass_ratio+rim_acceleration);
+    }
+    // Split the legacy swept-flow geometry into equal upper and lower shares,
+    // so mirror-symmetric motion recovers the legacy volume flow.
+    b->upper_ul=.5*upper.swept;
+    b->lower_ul=.5*lower.swept;
+    b->ul=b->upper_ul+b->lower_ul;
+    b->xpast=b->x; b->ypast=b->y; b->x=upper.x; b->y=upper.y;
+    b->lower_xpast=b->lower_x; b->lower_ypast=b->lower_y; b->lower_x=lower.x; b->lower_y=lower.y;
+    b->old_ua=b->ua;
+}
+
 __device__ float inlet_velocity(Boundary* b,const Config* c,float mean_h) {
     double w=c->lip_width, thickness=c->lip_thickness, scup=c->lip_cup_area;
     double h=c->feedback ? mean_h*PUNIT : 0.;
-    double zb=RHO0*C0/c->area_in, area=2*w*b->y;
+    double zb=RHO0*C0/c->area_in, area=c->lower_lip_mode ? w*(b->y+b->lower_y) : 2*w*b->y;
     double ua=0., gap=0.;
     if (area>1e-12) {
         double a=RHO0*(.5/(area*area)-1/(scup*area)+1/(scup*scup));
@@ -362,7 +437,10 @@ extern "C" __global__ void fluxes(const Vec* current,const Vec* predicted,const 
         if(inlet) {
             double t=(double)clock->step*c->dt;
             if(c->mode==0) {
-                if(!stage) step_lips(boundary,c,t);
+                if(!stage) {
+                    if(c->lower_lip_mode) step_two_lips(boundary,c,t);
+                    else step_lips(boundary,c,t);
+                }
                 shared_condition=inlet_velocity(boundary,c,integrated/c->area_in);
             } else if(c->mode==3) {
                 double v=(t-.00045)/.00007;
@@ -440,10 +518,14 @@ extern "C" __global__ void advance(Vec* current,Vec* predicted,const Cell* cells
         if((fabsf(result.z)+fabsf(result.r))*inv+sqrtf(sound2)>c->guard) atomicOr(&clock->error,2);
         if(i==0) {
             if(clock->step%c->stride==c->stride-1) {
-                float* row=trace+11*(clock->step/c->stride);
+                float* row=trace+c->trace_columns*(clock->step/c->stride);
                 row[0]=b->p; row[1]=b->ua+b->ul; row[2]=b->x; row[3]=b->y;
                 row[4]=b->ua; row[5]=b->ul; row[6]=b->pm; row[7]=b->plip;
                 row[8]=b->in_h; row[9]=b->bell_flux; row[10]=b->bell_p;
+                if(c->lower_lip_mode) {
+                    row[11]=b->lower_x; row[12]=b->lower_y; row[13]=b->rim_force;
+                    row[14]=b->upper_ul; row[15]=b->lower_ul;
+                }
             }
             ++clock->step;
         }

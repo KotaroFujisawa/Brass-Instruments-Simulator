@@ -1,0 +1,395 @@
+{
+  "target_hz": 58.27047018976124,
+  "lip_frequencies_hz": [
+    48.0,
+    52.0,
+    56.0,
+    60.3,
+    64.0
+  ],
+  "pressures_kpa": [
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0
+  ],
+  "modes": {
+    "free": {
+      "by_pressure": [
+        {
+          "pressure_kpa": 8.0,
+          "success_count": 1,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 60.3,
+              "hi_hz": 60.3,
+              "width_hz": 0.0,
+              "points": 1
+            }
+          ],
+          "longest_width_hz": 0.0
+        },
+        {
+          "pressure_kpa": 8.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 9.0,
+          "success_count": 3,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 52.0,
+              "hi_hz": 60.3,
+              "width_hz": 8.3,
+              "points": 3
+            }
+          ],
+          "longest_width_hz": 8.3
+        },
+        {
+          "pressure_kpa": 9.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 10.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 10.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 11.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 52.0,
+              "hi_hz": 56.0,
+              "width_hz": 4.0,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.0
+        },
+        {
+          "pressure_kpa": 11.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 52.0,
+              "hi_hz": 56.0,
+              "width_hz": 4.0,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.0
+        },
+        {
+          "pressure_kpa": 12.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 52.0,
+              "hi_hz": 56.0,
+              "width_hz": 4.0,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.0
+        }
+      ],
+      "by_frequency": [
+        {
+          "lip_frequency_hz": 48.0,
+          "highest_target_pressure_kpa": null,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "no_observed_target"
+        },
+        {
+          "lip_frequency_hz": 52.0,
+          "highest_target_pressure_kpa": 12.0,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "sample_limit"
+        },
+        {
+          "lip_frequency_hz": 56.0,
+          "highest_target_pressure_kpa": 12.0,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "sample_limit"
+        },
+        {
+          "lip_frequency_hz": 60.3,
+          "highest_target_pressure_kpa": 10.5,
+          "next_valid_non_target_pressure_kpa": 10.75,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "complete_above"
+        },
+        {
+          "lip_frequency_hz": 64.0,
+          "highest_target_pressure_kpa": null,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "no_observed_target"
+        }
+      ],
+      "highest_target_pressure_kpa": 12.0,
+      "reaches_pressure_limit": true,
+      "target_count": 18,
+      "invalid_count": 0,
+      "missing_count": 0
+    },
+    "rim": {
+      "by_pressure": [
+        {
+          "pressure_kpa": 8.0,
+          "success_count": 3,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 64.0,
+              "width_hz": 8.0,
+              "points": 3
+            }
+          ],
+          "longest_width_hz": 8.0
+        },
+        {
+          "pressure_kpa": 8.5,
+          "success_count": 3,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 64.0,
+              "width_hz": 8.0,
+              "points": 3
+            }
+          ],
+          "longest_width_hz": 8.0
+        },
+        {
+          "pressure_kpa": 9.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 9.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 10.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 10.5,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 11.0,
+          "success_count": 2,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 60.3,
+              "width_hz": 4.3,
+              "points": 2
+            }
+          ],
+          "longest_width_hz": 4.3
+        },
+        {
+          "pressure_kpa": 11.5,
+          "success_count": 1,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 56.0,
+              "width_hz": 0.0,
+              "points": 1
+            }
+          ],
+          "longest_width_hz": 0.0
+        },
+        {
+          "pressure_kpa": 12.0,
+          "success_count": 1,
+          "missing_count": 0,
+          "invalid_count": 0,
+          "bands": [
+            {
+              "lo_hz": 56.0,
+              "hi_hz": 56.0,
+              "width_hz": 0.0,
+              "points": 1
+            }
+          ],
+          "longest_width_hz": 0.0
+        }
+      ],
+      "by_frequency": [
+        {
+          "lip_frequency_hz": 48.0,
+          "highest_target_pressure_kpa": null,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "no_observed_target"
+        },
+        {
+          "lip_frequency_hz": 52.0,
+          "highest_target_pressure_kpa": null,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "no_observed_target"
+        },
+        {
+          "lip_frequency_hz": 56.0,
+          "highest_target_pressure_kpa": 12.0,
+          "next_valid_non_target_pressure_kpa": null,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "sample_limit"
+        },
+        {
+          "lip_frequency_hz": 60.3,
+          "highest_target_pressure_kpa": 11.25,
+          "next_valid_non_target_pressure_kpa": 11.5,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "complete_above"
+        },
+        {
+          "lip_frequency_hz": 64.0,
+          "highest_target_pressure_kpa": 8.5,
+          "next_valid_non_target_pressure_kpa": 9.0,
+          "unresolved_higher_pressures_kpa": [],
+          "status": "complete_above"
+        }
+      ],
+      "highest_target_pressure_kpa": 12.0,
+      "reaches_pressure_limit": true,
+      "target_count": 18,
+      "invalid_count": 0,
+      "missing_count": 0
+    }
+  },
+  "pitch_tolerance_cents": 75.0,
+  "pressure_refinement": {
+    "lip_frequencies_hz": [
+      60.3
+    ],
+    "pressures_kpa": [
+      10.75,
+      11.25
+    ]
+  }
+}

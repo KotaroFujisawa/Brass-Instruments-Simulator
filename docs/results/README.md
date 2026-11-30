@@ -4,6 +4,10 @@
 
 公開した音声の計算値と解析結果です。音声生成や検証のスクリプトを再実行すると、`output/` に新しいレポートが出力されます。ユーフォニアム、オフィクレイド、ダブルホルン、フリューゲルホルン、キー付きビューグルのレポートでは、`render` に生成時の測定値を、`independent_wav_check` に書き出したWAVを独立に解析した結果を記録しています。`filename` とSHA-256で [公開ファイルの一覧](../../samples/manifest.json) と照合できます。
 
+## B♭チューバのペダルB♭1とシフト奏法
+
+下唇のリム拘束を変えた比較です。縮約モデルの798条件と、8〜12 kPaの軸対称非線形モデルの基本90条件・追加10条件を収録しています。 [シフト奏法を想定したモデル](../ja/LIP_SHIFT_MODEL.md) · [強奏時の比較と図](../ja/TUBA_FF_SWEEP.md) · [縮約掃引のJSON（gzip圧縮）](lip_shift/reduced_trials.json.gz) · [非線形掃引のJSON（gzip圧縮）](lip_shift/tuba_ff_sweep.json.gz) · [成功帯と最高成功圧の集計](lip_shift/bb1_nonlinear_summary.json)
+
 ## 10楽器の発音範囲
 
 10楽器187音で、吹奏圧と唇の固有振動数を変えた計143,616条件の判定を収録しています。 [比較レポートと図](../ja/PLAYABILITY.md) · [全試行のCSV（gzip圧縮）](playability/allbrass_playability_trials.csv.gz) · [集計と非線形照合のJSON](playability/allbrass_playability_results.json)
