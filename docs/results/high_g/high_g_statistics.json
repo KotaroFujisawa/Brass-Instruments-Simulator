@@ -1,0 +1,4123 @@
+{
+  "trumpet_f5": {
+    "target_hz": 698.4564628660078,
+    "n": 768,
+    "counts": {
+      "no_sustain": 339,
+      "other": 300,
+      "unstable": 9,
+      "target": 120
+    },
+    "minimum_pressure_pa": 6000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 726.39472,
+            "high_hz": 740.36385,
+            "n": 2,
+            "width_cents": 32.97688550526336
+          },
+          "all_intervals": [
+            {
+              "low_hz": 726.39472,
+              "high_hz": 740.36385,
+              "n": 2,
+              "width_cents": 32.97688550526336
+            }
+          ],
+          "n_success": 2
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 698.45646,
+            "high_hz": 712.42559,
+            "n": 2,
+            "width_cents": 34.28298458017008
+          },
+          "all_intervals": [
+            {
+              "low_hz": 698.45646,
+              "high_hz": 712.42559,
+              "n": 2,
+              "width_cents": 34.28298458017008
+            }
+          ],
+          "n_success": 2
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 684.48733,
+            "high_hz": 754.33298,
+            "n": 6,
+            "width_cents": 168.2131990254749
+          },
+          "all_intervals": [
+            {
+              "low_hz": 684.48733,
+              "high_hz": 754.33298,
+              "n": 6,
+              "width_cents": 168.2131990254749
+            },
+            {
+              "low_hz": 782.27124,
+              "high_hz": 782.27124,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 7
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 670.5182,
+            "high_hz": 782.27124,
+            "n": 9,
+            "width_cents": 266.8709203576487
+          },
+          "all_intervals": [
+            {
+              "low_hz": 670.5182,
+              "high_hz": 782.27124,
+              "n": 9,
+              "width_cents": 266.8709203576487
+            }
+          ],
+          "n_success": 9
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 656.54908,
+            "high_hz": 782.27124,
+            "n": 10,
+            "width_cents": 303.31927503857014
+          },
+          "all_intervals": [
+            {
+              "low_hz": 656.54908,
+              "high_hz": 782.27124,
+              "n": 10,
+              "width_cents": 303.31927503857014
+            }
+          ],
+          "n_success": 10
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 656.54908,
+            "high_hz": 782.27124,
+            "n": 10,
+            "width_cents": 303.31927503857014
+          },
+          "all_intervals": [
+            {
+              "low_hz": 656.54908,
+              "high_hz": 782.27124,
+              "n": 10,
+              "width_cents": 303.31927503857014
+            }
+          ],
+          "n_success": 10
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 656.54908,
+            "high_hz": 782.27124,
+            "n": 10,
+            "width_cents": 303.31927503857014
+          },
+          "all_intervals": [
+            {
+              "low_hz": 656.54908,
+              "high_hz": 782.27124,
+              "n": 10,
+              "width_cents": 303.31927503857014
+            }
+          ],
+          "n_success": 10
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 642.57995,
+            "high_hz": 782.27124,
+            "n": 11,
+            "width_cents": 340.5515515030168
+          },
+          "all_intervals": [
+            {
+              "low_hz": 642.57995,
+              "high_hz": 782.27124,
+              "n": 11,
+              "width_cents": 340.5515515030168
+            }
+          ],
+          "n_success": 11
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 642.57995,
+            "high_hz": 768.30211,
+            "n": 10,
+            "width_cents": 309.3572996539657
+          },
+          "all_intervals": [
+            {
+              "low_hz": 642.57995,
+              "high_hz": 768.30211,
+              "n": 10,
+              "width_cents": 309.3572996539657
+            }
+          ],
+          "n_success": 10
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 642.57995,
+            "high_hz": 768.30211,
+            "n": 10,
+            "width_cents": 309.3572996539657
+          },
+          "all_intervals": [
+            {
+              "low_hz": 642.57995,
+              "high_hz": 768.30211,
+              "n": 10,
+              "width_cents": 309.3572996539657
+            }
+          ],
+          "n_success": 10
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 628.61082,
+            "high_hz": 754.33298,
+            "n": 10,
+            "width_cents": 315.6412778203414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 628.61082,
+              "high_hz": 754.33298,
+              "n": 10,
+              "width_cents": 315.6412778203414
+            }
+          ],
+          "n_success": 10
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 628.61082,
+            "high_hz": 754.33298,
+            "n": 10,
+            "width_cents": 315.6412778203414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 628.61082,
+              "high_hz": 754.33298,
+              "n": 10,
+              "width_cents": 315.6412778203414
+            }
+          ],
+          "n_success": 10
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 628.61082,
+            "high_hz": 740.36385,
+            "n": 9,
+            "width_cents": 283.28081896790246
+          },
+          "all_intervals": [
+            {
+              "low_hz": 628.61082,
+              "high_hz": 740.36385,
+              "n": 9,
+              "width_cents": 283.28081896790246
+            }
+          ],
+          "n_success": 9
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 614.64169,
+            "high_hz": 740.36385,
+            "n": 10,
+            "width_cents": 322.18659407652575
+          },
+          "all_intervals": [
+            {
+              "low_hz": 614.64169,
+              "high_hz": 740.36385,
+              "n": 10,
+              "width_cents": 322.18659407652575
+            }
+          ],
+          "n_success": 10
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 740.36385,
+            "high_hz": 740.36385,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 740.36385,
+              "high_hz": 740.36385,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "7000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 740.36385,
+            "high_hz": 754.33298,
+            "n": 2,
+            "width_cents": 32.360458852438555
+          },
+          "all_intervals": [
+            {
+              "low_hz": 740.36385,
+              "high_hz": 754.33298,
+              "n": 2,
+              "width_cents": 32.360458852438555
+            }
+          ],
+          "n_success": 2
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 726.39472,
+            "high_hz": 768.30211,
+            "n": 4,
+            "width_cents": 97.10399966026084
+          },
+          "all_intervals": [
+            {
+              "low_hz": 726.39472,
+              "high_hz": 768.30211,
+              "n": 4,
+              "width_cents": 97.10399966026084
+            }
+          ],
+          "n_success": 4
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 726.39472,
+            "high_hz": 768.30211,
+            "n": 4,
+            "width_cents": 97.10399966026084
+          },
+          "all_intervals": [
+            {
+              "low_hz": 726.39472,
+              "high_hz": 768.30211,
+              "n": 4,
+              "width_cents": 97.10399966026084
+            }
+          ],
+          "n_success": 4
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 712.42559,
+            "high_hz": 754.33298,
+            "n": 4,
+            "width_cents": 98.95459763049197
+          },
+          "all_intervals": [
+            {
+              "low_hz": 712.42559,
+              "high_hz": 754.33298,
+              "n": 4,
+              "width_cents": 98.95459763049197
+            }
+          ],
+          "n_success": 4
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 698.45646,
+            "high_hz": 754.33298,
+            "n": 5,
+            "width_cents": 133.2375822106619
+          },
+          "all_intervals": [
+            {
+              "low_hz": 698.45646,
+              "high_hz": 754.33298,
+              "n": 5,
+              "width_cents": 133.2375822106619
+            }
+          ],
+          "n_success": 5
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 698.45646,
+            "high_hz": 740.36385,
+            "n": 4,
+            "width_cents": 100.8771233582231
+          },
+          "all_intervals": [
+            {
+              "low_hz": 698.45646,
+              "high_hz": 740.36385,
+              "n": 4,
+              "width_cents": 100.8771233582231
+            }
+          ],
+          "n_success": 4
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 684.48733,
+            "high_hz": 726.39472,
+            "n": 4,
+            "width_cents": 102.87585466777269
+          },
+          "all_intervals": [
+            {
+              "low_hz": 684.48733,
+              "high_hz": 726.39472,
+              "n": 4,
+              "width_cents": 102.87585466777269
+            }
+          ],
+          "n_success": 4
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 684.48733,
+            "high_hz": 726.39472,
+            "n": 4,
+            "width_cents": 102.87585466777269
+          },
+          "all_intervals": [
+            {
+              "low_hz": 684.48733,
+              "high_hz": 726.39472,
+              "n": 4,
+              "width_cents": 102.87585466777269
+            }
+          ],
+          "n_success": 4
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 684.48733,
+            "high_hz": 726.39472,
+            "n": 4,
+            "width_cents": 102.87585466777269
+          },
+          "all_intervals": [
+            {
+              "low_hz": 684.48733,
+              "high_hz": 726.39472,
+              "n": 4,
+              "width_cents": 102.87585466777269
+            }
+          ],
+          "n_success": 4
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 670.5182,
+            "high_hz": 712.42559,
+            "n": 4,
+            "width_cents": 104.9554155755475
+          },
+          "all_intervals": [
+            {
+              "low_hz": 670.5182,
+              "high_hz": 712.42559,
+              "n": 4,
+              "width_cents": 104.9554155755475
+            }
+          ],
+          "n_success": 4
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 670.5182,
+            "high_hz": 712.42559,
+            "n": 4,
+            "width_cents": 104.9554155755475
+          },
+          "all_intervals": [
+            {
+              "low_hz": 670.5182,
+              "high_hz": 712.42559,
+              "n": 4,
+              "width_cents": 104.9554155755475
+            }
+          ],
+          "n_success": 4
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 656.54908,
+            "high_hz": 698.45646,
+            "n": 4,
+            "width_cents": 107.12078567629877
+          },
+          "all_intervals": [
+            {
+              "low_hz": 656.54908,
+              "high_hz": 698.45646,
+              "n": 4,
+              "width_cents": 107.12078567629877
+            }
+          ],
+          "n_success": 4
+        }
+      }
+    }
+  },
+  "trumpet_g5": {
+    "target_hz": 783.9908719634985,
+    "n": 768,
+    "counts": {
+      "no_sustain": 385,
+      "other": 277,
+      "unstable": 12,
+      "target": 94
+    },
+    "minimum_pressure_pa": 7000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 799.67069,
+            "high_hz": 799.67069,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 799.67069,
+              "high_hz": 799.67069,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 831.03032,
+            "high_hz": 831.03032,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 831.03032,
+              "high_hz": 831.03032,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 831.03032,
+            "n": 4,
+            "width_cents": 100.87711316304566
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 831.03032,
+              "n": 4,
+              "width_cents": 100.87711316304566
+            },
+            {
+              "low_hz": 862.38996,
+              "high_hz": 878.06978,
+              "n": 2,
+              "width_cents": 31.194255258243693
+            }
+          ],
+          "n_success": 6
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 846.71014,
+            "n": 5,
+            "width_cents": 133.2375756843567
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 846.71014,
+              "n": 5,
+              "width_cents": 133.2375756843567
+            },
+            {
+              "low_hz": 878.06978,
+              "high_hz": 878.06978,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 6
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 878.06978,
+            "n": 7,
+            "width_cents": 196.19848978061736
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 878.06978,
+              "n": 7,
+              "width_cents": 196.19848978061736
+            }
+          ],
+          "n_success": 7
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 768.31105,
+            "high_hz": 893.74959,
+            "n": 9,
+            "width_cents": 261.8162064313331
+          },
+          "all_intervals": [
+            {
+              "low_hz": 768.31105,
+              "high_hz": 893.74959,
+              "n": 9,
+              "width_cents": 261.8162064313331
+            }
+          ],
+          "n_success": 9
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 768.31105,
+            "high_hz": 893.74959,
+            "n": 9,
+            "width_cents": 261.8162064313331
+          },
+          "all_intervals": [
+            {
+              "low_hz": 768.31105,
+              "high_hz": 893.74959,
+              "n": 9,
+              "width_cents": 261.8162064313331
+            }
+          ],
+          "n_success": 9
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 768.31105,
+            "high_hz": 893.74959,
+            "n": 9,
+            "width_cents": 261.8162064313331
+          },
+          "all_intervals": [
+            {
+              "low_hz": 768.31105,
+              "high_hz": 893.74959,
+              "n": 9,
+              "width_cents": 261.8162064313331
+            }
+          ],
+          "n_success": 9
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 752.63124,
+            "high_hz": 878.06978,
+            "n": 9,
+            "width_cents": 266.87090560373764
+          },
+          "all_intervals": [
+            {
+              "low_hz": 752.63124,
+              "high_hz": 878.06978,
+              "n": 9,
+              "width_cents": 266.87090560373764
+            }
+          ],
+          "n_success": 9
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 752.63124,
+            "high_hz": 878.06978,
+            "n": 9,
+            "width_cents": 266.87090560373764
+          },
+          "all_intervals": [
+            {
+              "low_hz": 752.63124,
+              "high_hz": 878.06978,
+              "n": 9,
+              "width_cents": 266.87090560373764
+            }
+          ],
+          "n_success": 9
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 736.95142,
+            "high_hz": 878.06978,
+            "n": 10,
+            "width_cents": 303.31929032891867
+          },
+          "all_intervals": [
+            {
+              "low_hz": 736.95142,
+              "high_hz": 878.06978,
+              "n": 10,
+              "width_cents": 303.31929032891867
+            }
+          ],
+          "n_success": 10
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 736.95142,
+            "high_hz": 862.38996,
+            "n": 9,
+            "width_cents": 272.12503507067515
+          },
+          "all_intervals": [
+            {
+              "low_hz": 736.95142,
+              "high_hz": 862.38996,
+              "n": 9,
+              "width_cents": 272.12503507067515
+            }
+          ],
+          "n_success": 9
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 721.2716,
+            "high_hz": 846.71014,
+            "n": 9,
+            "width_cents": 277.5906571057116
+          },
+          "all_intervals": [
+            {
+              "low_hz": 721.2716,
+              "high_hz": 846.71014,
+              "n": 9,
+              "width_cents": 277.5906571057116
+            }
+          ],
+          "n_success": 9
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "8000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 831.03032,
+            "high_hz": 831.03032,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 831.03032,
+              "high_hz": 831.03032,
+              "n": 1,
+              "width_cents": 0.0
+            },
+            {
+              "low_hz": 862.38996,
+              "high_hz": 862.38996,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 2
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 831.03032,
+            "high_hz": 846.71014,
+            "n": 2,
+            "width_cents": 32.36046252131112
+          },
+          "all_intervals": [
+            {
+              "low_hz": 831.03032,
+              "high_hz": 846.71014,
+              "n": 2,
+              "width_cents": 32.36046252131112
+            }
+          ],
+          "n_success": 2
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 831.03032,
+            "high_hz": 878.06978,
+            "n": 4,
+            "width_cents": 95.32137661757189
+          },
+          "all_intervals": [
+            {
+              "low_hz": 831.03032,
+              "high_hz": 878.06978,
+              "n": 4,
+              "width_cents": 95.32137661757189
+            }
+          ],
+          "n_success": 4
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 815.35051,
+            "high_hz": 878.06978,
+            "n": 5,
+            "width_cents": 128.2982446998146
+          },
+          "all_intervals": [
+            {
+              "low_hz": 815.35051,
+              "high_hz": 878.06978,
+              "n": 5,
+              "width_cents": 128.2982446998146
+            }
+          ],
+          "n_success": 5
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 799.67069,
+            "high_hz": 862.38996,
+            "n": 5,
+            "width_cents": 130.72124625742103
+          },
+          "all_intervals": [
+            {
+              "low_hz": 799.67069,
+              "high_hz": 862.38996,
+              "n": 5,
+              "width_cents": 130.72124625742103
+            }
+          ],
+          "n_success": 5
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 799.67069,
+            "high_hz": 862.38996,
+            "n": 5,
+            "width_cents": 130.72124625742103
+          },
+          "all_intervals": [
+            {
+              "low_hz": 799.67069,
+              "high_hz": 862.38996,
+              "n": 5,
+              "width_cents": 130.72124625742103
+            }
+          ],
+          "n_success": 5
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 862.38996,
+            "n": 6,
+            "width_cents": 165.00423452237385
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 862.38996,
+              "n": 6,
+              "width_cents": 165.00423452237385
+            }
+          ],
+          "n_success": 6
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 846.71014,
+            "n": 5,
+            "width_cents": 133.2375756843567
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 846.71014,
+              "n": 5,
+              "width_cents": 133.2375756843567
+            }
+          ],
+          "n_success": 5
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 783.99087,
+            "high_hz": 831.03032,
+            "n": 4,
+            "width_cents": 100.87711316304566
+          },
+          "all_intervals": [
+            {
+              "low_hz": 783.99087,
+              "high_hz": 831.03032,
+              "n": 4,
+              "width_cents": 100.87711316304566
+            }
+          ],
+          "n_success": 4
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 768.31105,
+            "high_hz": 815.35051,
+            "n": 4,
+            "width_cents": 102.87586573079862
+          },
+          "all_intervals": [
+            {
+              "low_hz": 768.31105,
+              "high_hz": 815.35051,
+              "n": 4,
+              "width_cents": 102.87586573079862
+            }
+          ],
+          "n_success": 4
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 768.31105,
+            "high_hz": 815.35051,
+            "n": 4,
+            "width_cents": 102.87586573079862
+          },
+          "all_intervals": [
+            {
+              "low_hz": 768.31105,
+              "high_hz": 815.35051,
+              "n": 4,
+              "width_cents": 102.87586573079862
+            }
+          ],
+          "n_success": 4
+        }
+      }
+    }
+  },
+  "trumpet_a5": {
+    "target_hz": 880.0,
+    "n": 768,
+    "counts": {
+      "no_sustain": 443,
+      "other": 247,
+      "unstable": 4,
+      "target": 74
+    },
+    "minimum_pressure_pa": 9000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "8000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 915.2,
+            "n": 3,
+            "width_cents": 67.90023403964102
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 915.2,
+              "n": 3,
+              "width_cents": 67.90023403964102
+            }
+          ],
+          "n_success": 3
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 932.8,
+            "high_hz": 950.4,
+            "n": 2,
+            "width_cents": 32.36045712032323
+          },
+          "all_intervals": [
+            {
+              "low_hz": 932.8,
+              "high_hz": 950.4,
+              "n": 2,
+              "width_cents": 32.36045712032323
+            }
+          ],
+          "n_success": 2
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 932.8,
+            "n": 4,
+            "width_cents": 100.87711774616947
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 932.8,
+              "n": 4,
+              "width_cents": 100.87711774616947
+            },
+            {
+              "low_hz": 968.0,
+              "high_hz": 968.0,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 5
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 950.4,
+            "n": 5,
+            "width_cents": 133.23757486649274
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 950.4,
+              "n": 5,
+              "width_cents": 133.23757486649274
+            },
+            {
+              "low_hz": 985.6,
+              "high_hz": 985.6,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 6
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 897.6,
+            "high_hz": 968.0,
+            "n": 5,
+            "width_cents": 130.72124586379672
+          },
+          "all_intervals": [
+            {
+              "low_hz": 897.6,
+              "high_hz": 968.0,
+              "n": 5,
+              "width_cents": 130.72124586379672
+            },
+            {
+              "low_hz": 1003.2,
+              "high_hz": 1003.2,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 6
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 1003.2,
+            "n": 8,
+            "width_cents": 226.84058926802058
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 1003.2,
+              "n": 8,
+              "width_cents": 226.84058926802058
+            }
+          ],
+          "n_success": 8
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 1003.2,
+            "n": 8,
+            "width_cents": 226.84058926802058
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 1003.2,
+              "n": 8,
+              "width_cents": 226.84058926802058
+            }
+          ],
+          "n_success": 8
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 880.0,
+            "high_hz": 1003.2,
+            "n": 8,
+            "width_cents": 226.84058926802058
+          },
+          "all_intervals": [
+            {
+              "low_hz": 880.0,
+              "high_hz": 1003.2,
+              "n": 8,
+              "width_cents": 226.84058926802058
+            }
+          ],
+          "n_success": 8
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 862.4,
+            "high_hz": 1003.2,
+            "n": 9,
+            "width_cents": 261.81620405944045
+          },
+          "all_intervals": [
+            {
+              "low_hz": 862.4,
+              "high_hz": 1003.2,
+              "n": 9,
+              "width_cents": 261.81620405944045
+            }
+          ],
+          "n_success": 9
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 862.4,
+            "high_hz": 1003.2,
+            "n": 9,
+            "width_cents": 261.81620405944045
+          },
+          "all_intervals": [
+            {
+              "low_hz": 862.4,
+              "high_hz": 1003.2,
+              "n": 9,
+              "width_cents": 261.81620405944045
+            }
+          ],
+          "n_success": 9
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 844.8,
+            "high_hz": 1003.2,
+            "n": 10,
+            "width_cents": 297.51301613230294
+          },
+          "all_intervals": [
+            {
+              "low_hz": 844.8,
+              "high_hz": 1003.2,
+              "n": 10,
+              "width_cents": 297.51301613230294
+            }
+          ],
+          "n_success": 10
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "8000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "9000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 950.4,
+            "high_hz": 950.4,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 950.4,
+              "high_hz": 950.4,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 968.0,
+            "high_hz": 968.0,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 968.0,
+              "high_hz": 968.0,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 950.4,
+            "high_hz": 950.4,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 950.4,
+              "high_hz": 950.4,
+              "n": 1,
+              "width_cents": 0.0
+            },
+            {
+              "low_hz": 985.6,
+              "high_hz": 985.6,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 2
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 950.4,
+            "high_hz": 968.0,
+            "n": 2,
+            "width_cents": 31.766653633429414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 950.4,
+              "high_hz": 968.0,
+              "n": 2,
+              "width_cents": 31.766653633429414
+            }
+          ],
+          "n_success": 2
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 950.4,
+            "high_hz": 985.6,
+            "n": 3,
+            "width_cents": 62.960903872962575
+          },
+          "all_intervals": [
+            {
+              "low_hz": 950.4,
+              "high_hz": 985.6,
+              "n": 3,
+              "width_cents": 62.960903872962575
+            }
+          ],
+          "n_success": 3
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 932.8,
+            "high_hz": 1003.2,
+            "n": 5,
+            "width_cents": 125.96347152185133
+          },
+          "all_intervals": [
+            {
+              "low_hz": 932.8,
+              "high_hz": 1003.2,
+              "n": 5,
+              "width_cents": 125.96347152185133
+            }
+          ],
+          "n_success": 5
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 932.8,
+            "high_hz": 1003.2,
+            "n": 5,
+            "width_cents": 125.96347152185133
+          },
+          "all_intervals": [
+            {
+              "low_hz": 932.8,
+              "high_hz": 1003.2,
+              "n": 5,
+              "width_cents": 125.96347152185133
+            }
+          ],
+          "n_success": 5
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 915.2,
+            "high_hz": 985.6,
+            "n": 5,
+            "width_cents": 128.29824469981426
+          },
+          "all_intervals": [
+            {
+              "low_hz": 915.2,
+              "high_hz": 985.6,
+              "n": 5,
+              "width_cents": 128.29824469981426
+            }
+          ],
+          "n_success": 5
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 897.6,
+            "high_hz": 968.0,
+            "n": 5,
+            "width_cents": 130.72124586379672
+          },
+          "all_intervals": [
+            {
+              "low_hz": 897.6,
+              "high_hz": 968.0,
+              "n": 5,
+              "width_cents": 130.72124586379672
+            }
+          ],
+          "n_success": 5
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 897.6,
+            "high_hz": 968.0,
+            "n": 5,
+            "width_cents": 130.72124586379672
+          },
+          "all_intervals": [
+            {
+              "low_hz": 897.6,
+              "high_hz": 968.0,
+              "n": 5,
+              "width_cents": 130.72124586379672
+            }
+          ],
+          "n_success": 5
+        }
+      }
+    }
+  },
+  "trombone_g4_7": {
+    "target_hz": 391.99543598174927,
+    "n": 768,
+    "counts": {
+      "no_sustain": 313,
+      "unstable": 16,
+      "other": 337,
+      "target": 102
+    },
+    "minimum_pressure_pa": 6000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 384.15553,
+            "n": 2,
+            "width_cents": 35.69681770610822
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 384.15553,
+              "n": 2,
+              "width_cents": 35.69681770610822
+            },
+            {
+              "low_hz": 407.67525,
+              "high_hz": 415.51516,
+              "n": 2,
+              "width_cents": 32.97688931524623
+            }
+          ],
+          "n_success": 4
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 423.35507,
+            "n": 8,
+            "width_cents": 240.35837623265792
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 423.35507,
+              "n": 8,
+              "width_cents": 240.35837623265792
+            }
+          ],
+          "n_success": 8
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 423.35507,
+            "n": 8,
+            "width_cents": 240.35837623265792
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 423.35507,
+              "n": 8,
+              "width_cents": 240.35837623265792
+            }
+          ],
+          "n_success": 8
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 423.35507,
+            "n": 8,
+            "width_cents": 240.35837623265792
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 423.35507,
+              "n": 8,
+              "width_cents": 240.35837623265792
+            }
+          ],
+          "n_success": 8
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 423.35507,
+            "n": 8,
+            "width_cents": 240.35837623265792
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 423.35507,
+              "n": 8,
+              "width_cents": 240.35837623265792
+            }
+          ],
+          "n_success": 8
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 415.51516,
+            "n": 8,
+            "width_cents": 245.23019458440064
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 415.51516,
+              "n": 8,
+              "width_cents": 245.23019458440064
+            }
+          ],
+          "n_success": 8
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 415.51516,
+            "n": 8,
+            "width_cents": 245.23019458440064
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 415.51516,
+              "n": 8,
+              "width_cents": 245.23019458440064
+            }
+          ],
+          "n_success": 8
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 407.67525,
+            "n": 7,
+            "width_cents": 212.25330526915414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 407.67525,
+              "n": 7,
+              "width_cents": 212.25330526915414
+            }
+          ],
+          "n_success": 7
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 407.67525,
+            "n": 8,
+            "width_cents": 250.30394334263374
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 407.67525,
+              "n": 8,
+              "width_cents": 250.30394334263374
+            }
+          ],
+          "n_success": 8
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 399.83534,
+            "n": 7,
+            "width_cents": 216.68668611044984
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 399.83534,
+              "n": 7,
+              "width_cents": 216.68668611044984
+            }
+          ],
+          "n_success": 7
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 344.95598,
+            "high_hz": 399.83534,
+            "n": 8,
+            "width_cents": 255.59246603291638
+          },
+          "all_intervals": [
+            {
+              "low_hz": 344.95598,
+              "high_hz": 399.83534,
+              "n": 8,
+              "width_cents": 255.59246603291638
+            }
+          ],
+          "n_success": 8
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 407.67525,
+            "high_hz": 415.51516,
+            "n": 2,
+            "width_cents": 32.97688931524623
+          },
+          "all_intervals": [
+            {
+              "low_hz": 407.67525,
+              "high_hz": 415.51516,
+              "n": 2,
+              "width_cents": 32.97688931524623
+            }
+          ],
+          "n_success": 2
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 399.83534,
+            "high_hz": 415.51516,
+            "n": 3,
+            "width_cents": 66.59414654743014
+          },
+          "all_intervals": [
+            {
+              "low_hz": 399.83534,
+              "high_hz": 415.51516,
+              "n": 3,
+              "width_cents": 66.59414654743014
+            }
+          ],
+          "n_success": 3
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 391.99544,
+            "high_hz": 423.35507,
+            "n": 5,
+            "width_cents": 133.2375536020325
+          },
+          "all_intervals": [
+            {
+              "low_hz": 391.99544,
+              "high_hz": 423.35507,
+              "n": 5,
+              "width_cents": 133.2375536020325
+            }
+          ],
+          "n_success": 5
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 384.15553,
+            "high_hz": 423.35507,
+            "n": 6,
+            "width_cents": 168.21317380136838
+          },
+          "all_intervals": [
+            {
+              "low_hz": 384.15553,
+              "high_hz": 423.35507,
+              "n": 6,
+              "width_cents": 168.21317380136838
+            }
+          ],
+          "n_success": 6
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 384.15553,
+            "high_hz": 423.35507,
+            "n": 6,
+            "width_cents": 168.21317380136838
+          },
+          "all_intervals": [
+            {
+              "low_hz": 384.15553,
+              "high_hz": 423.35507,
+              "n": 6,
+              "width_cents": 168.21317380136838
+            }
+          ],
+          "n_success": 6
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 407.67525,
+            "n": 6,
+            "width_cents": 175.02102439610022
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 407.67525,
+              "n": 6,
+              "width_cents": 175.02102439610022
+            }
+          ],
+          "n_success": 6
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 407.67525,
+            "n": 7,
+            "width_cents": 212.25330526915414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 407.67525,
+              "n": 7,
+              "width_cents": 212.25330526915414
+            }
+          ],
+          "n_success": 7
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 399.83534,
+            "n": 6,
+            "width_cents": 178.6360480369705
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 399.83534,
+              "n": 6,
+              "width_cents": 178.6360480369705
+            }
+          ],
+          "n_success": 6
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 399.83534,
+            "n": 6,
+            "width_cents": 178.6360480369705
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 399.83534,
+              "n": 6,
+              "width_cents": 178.6360480369705
+            }
+          ],
+          "n_success": 6
+        }
+      }
+    }
+  },
+  "trombone_g4_8": {
+    "target_hz": 391.99543598174927,
+    "n": 768,
+    "counts": {
+      "no_sustain": 315,
+      "other": 351,
+      "unstable": 14,
+      "target": 88
+    },
+    "minimum_pressure_pa": 6000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 384.15553,
+            "high_hz": 384.15553,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 384.15553,
+              "high_hz": 384.15553,
+              "n": 1,
+              "width_cents": 0.0
+            },
+            {
+              "low_hz": 399.83534,
+              "high_hz": 399.83534,
+              "n": 1,
+              "width_cents": 0.0
+            },
+            {
+              "low_hz": 415.51516,
+              "high_hz": 415.51516,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 3
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 384.15553,
+            "high_hz": 407.67525,
+            "n": 4,
+            "width_cents": 102.87582196481085
+          },
+          "all_intervals": [
+            {
+              "low_hz": 384.15553,
+              "high_hz": 407.67525,
+              "n": 4,
+              "width_cents": 102.87582196481085
+            },
+            {
+              "low_hz": 423.35507,
+              "high_hz": 423.35507,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 5
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 407.67525,
+            "n": 6,
+            "width_cents": 175.02102439610022
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 407.67525,
+              "n": 6,
+              "width_cents": 175.02102439610022
+            }
+          ],
+          "n_success": 6
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 407.67525,
+            "n": 7,
+            "width_cents": 212.25330526915414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 407.67525,
+              "n": 7,
+              "width_cents": 212.25330526915414
+            }
+          ],
+          "n_success": 7
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 399.83534,
+            "n": 7,
+            "width_cents": 216.68668611044984
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 399.83534,
+              "n": 7,
+              "width_cents": 216.68668611044984
+            }
+          ],
+          "n_success": 7
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 399.83534,
+            "n": 7,
+            "width_cents": 216.68668611044984
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 399.83534,
+              "n": 7,
+              "width_cents": 216.68668611044984
+            }
+          ],
+          "n_success": 7
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 399.83534,
+            "high_hz": 399.83534,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 399.83534,
+              "high_hz": 399.83534,
+              "n": 1,
+              "width_cents": 0.0
+            },
+            {
+              "low_hz": 415.51516,
+              "high_hz": 415.51516,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 2
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 391.99544,
+            "high_hz": 407.67525,
+            "n": 3,
+            "width_cents": 67.90020176547526
+          },
+          "all_intervals": [
+            {
+              "low_hz": 391.99544,
+              "high_hz": 407.67525,
+              "n": 3,
+              "width_cents": 67.90020176547526
+            },
+            {
+              "low_hz": 423.35507,
+              "high_hz": 423.35507,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 4
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 384.15553,
+            "high_hz": 423.35507,
+            "n": 6,
+            "width_cents": 168.21317380136838
+          },
+          "all_intervals": [
+            {
+              "low_hz": 384.15553,
+              "high_hz": 423.35507,
+              "n": 6,
+              "width_cents": 168.21317380136838
+            }
+          ],
+          "n_success": 6
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 423.35507,
+            "n": 7,
+            "width_cents": 203.90999150747666
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 423.35507,
+              "n": 7,
+              "width_cents": 203.90999150747666
+            }
+          ],
+          "n_success": 7
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 376.31562,
+            "high_hz": 415.51516,
+            "n": 6,
+            "width_cents": 171.54952898616546
+          },
+          "all_intervals": [
+            {
+              "low_hz": 376.31562,
+              "high_hz": 415.51516,
+              "n": 6,
+              "width_cents": 171.54952898616546
+            }
+          ],
+          "n_success": 6
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 415.51516,
+            "n": 7,
+            "width_cents": 207.99791371134683
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 415.51516,
+              "n": 7,
+              "width_cents": 207.99791371134683
+            }
+          ],
+          "n_success": 7
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 368.47571,
+            "high_hz": 407.67525,
+            "n": 6,
+            "width_cents": 175.02102439610022
+          },
+          "all_intervals": [
+            {
+              "low_hz": 368.47571,
+              "high_hz": 407.67525,
+              "n": 6,
+              "width_cents": 175.02102439610022
+            }
+          ],
+          "n_success": 6
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 360.6358,
+            "high_hz": 407.67525,
+            "n": 7,
+            "width_cents": 212.25330526915414
+          },
+          "all_intervals": [
+            {
+              "low_hz": 360.6358,
+              "high_hz": 407.67525,
+              "n": 7,
+              "width_cents": 212.25330526915414
+            }
+          ],
+          "n_success": 7
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 399.83534,
+            "n": 7,
+            "width_cents": 216.68668611044984
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 399.83534,
+              "n": 7,
+              "width_cents": 216.68668611044984
+            }
+          ],
+          "n_success": 7
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 352.79589,
+            "high_hz": 399.83534,
+            "n": 7,
+            "width_cents": 216.68668611044984
+          },
+          "all_intervals": [
+            {
+              "low_hz": 352.79589,
+              "high_hz": 399.83534,
+              "n": 7,
+              "width_cents": 216.68668611044984
+            }
+          ],
+          "n_success": 7
+        }
+      }
+    }
+  },
+  "trombone_f4": {
+    "target_hz": 349.2282314330039,
+    "n": 768,
+    "counts": {
+      "no_sustain": 282,
+      "other": 308,
+      "unstable": 18,
+      "target": 160
+    },
+    "minimum_pressure_pa": 4500.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": {
+            "low_hz": 370.18193,
+            "high_hz": 370.18193,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 370.18193,
+              "high_hz": 370.18193,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "5000.0": {
+          "longest": {
+            "low_hz": 342.24367,
+            "high_hz": 356.2128,
+            "n": 3,
+            "width_cents": 69.2586004031237
+          },
+          "all_intervals": [
+            {
+              "low_hz": 342.24367,
+              "high_hz": 356.2128,
+              "n": 3,
+              "width_cents": 69.2586004031237
+            },
+            {
+              "low_hz": 370.18193,
+              "high_hz": 377.16649,
+              "n": 2,
+              "width_cents": 32.36043546888132
+            }
+          ],
+          "n_success": 5
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 328.27454,
+            "high_hz": 377.16649,
+            "n": 8,
+            "width_cents": 240.35836788696042
+          },
+          "all_intervals": [
+            {
+              "low_hz": 328.27454,
+              "high_hz": 377.16649,
+              "n": 8,
+              "width_cents": 240.35836788696042
+            }
+          ],
+          "n_success": 8
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 321.28997,
+            "high_hz": 384.15105,
+            "n": 10,
+            "width_cents": 309.3573040626445
+          },
+          "all_intervals": [
+            {
+              "low_hz": 321.28997,
+              "high_hz": 384.15105,
+              "n": 10,
+              "width_cents": 309.3573040626445
+            }
+          ],
+          "n_success": 10
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 321.28997,
+            "high_hz": 384.15105,
+            "n": 10,
+            "width_cents": 309.3573040626445
+          },
+          "all_intervals": [
+            {
+              "low_hz": 321.28997,
+              "high_hz": 384.15105,
+              "n": 10,
+              "width_cents": 309.3573040626445
+            }
+          ],
+          "n_success": 10
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 314.30541,
+            "high_hz": 384.15105,
+            "n": 11,
+            "width_cents": 347.4079105896538
+          },
+          "all_intervals": [
+            {
+              "low_hz": 314.30541,
+              "high_hz": 384.15105,
+              "n": 11,
+              "width_cents": 347.4079105896538
+            }
+          ],
+          "n_success": 11
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 314.30541,
+            "high_hz": 384.15105,
+            "n": 11,
+            "width_cents": 347.4079105896538
+          },
+          "all_intervals": [
+            {
+              "low_hz": 314.30541,
+              "high_hz": 384.15105,
+              "n": 11,
+              "width_cents": 347.4079105896538
+            }
+          ],
+          "n_success": 11
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 314.30541,
+            "high_hz": 384.15105,
+            "n": 11,
+            "width_cents": 347.4079105896538
+          },
+          "all_intervals": [
+            {
+              "low_hz": 314.30541,
+              "high_hz": 384.15105,
+              "n": 11,
+              "width_cents": 347.4079105896538
+            }
+          ],
+          "n_success": 11
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 307.32084,
+            "high_hz": 384.15105,
+            "n": 12,
+            "width_cents": 386.3137138648348
+          },
+          "all_intervals": [
+            {
+              "low_hz": 307.32084,
+              "high_hz": 384.15105,
+              "n": 12,
+              "width_cents": 386.3137138648348
+            }
+          ],
+          "n_success": 12
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 307.32084,
+            "high_hz": 384.15105,
+            "n": 12,
+            "width_cents": 386.3137138648348
+          },
+          "all_intervals": [
+            {
+              "low_hz": 307.32084,
+              "high_hz": 384.15105,
+              "n": 12,
+              "width_cents": 386.3137138648348
+            }
+          ],
+          "n_success": 12
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 300.33628,
+            "high_hz": 377.16649,
+            "n": 12,
+            "width_cents": 394.34729161631276
+          },
+          "all_intervals": [
+            {
+              "low_hz": 300.33628,
+              "high_hz": 377.16649,
+              "n": 12,
+              "width_cents": 394.34729161631276
+            }
+          ],
+          "n_success": 12
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 300.33628,
+            "high_hz": 377.16649,
+            "n": 12,
+            "width_cents": 394.34729161631276
+          },
+          "all_intervals": [
+            {
+              "low_hz": 300.33628,
+              "high_hz": 377.16649,
+              "n": 12,
+              "width_cents": 394.34729161631276
+            }
+          ],
+          "n_success": 12
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 300.33628,
+            "high_hz": 377.16649,
+            "n": 12,
+            "width_cents": 394.34729161631276
+          },
+          "all_intervals": [
+            {
+              "low_hz": 300.33628,
+              "high_hz": 377.16649,
+              "n": 12,
+              "width_cents": 394.34729161631276
+            }
+          ],
+          "n_success": 12
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 300.33628,
+            "high_hz": 370.18193,
+            "n": 11,
+            "width_cents": 361.98685614743135
+          },
+          "all_intervals": [
+            {
+              "low_hz": 300.33628,
+              "high_hz": 370.18193,
+              "n": 11,
+              "width_cents": 361.98685614743135
+            }
+          ],
+          "n_success": 11
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 300.33628,
+            "high_hz": 370.18193,
+            "n": 11,
+            "width_cents": 361.98685614743135
+          },
+          "all_intervals": [
+            {
+              "low_hz": 300.33628,
+              "high_hz": 370.18193,
+              "n": 11,
+              "width_cents": 361.98685614743135
+            }
+          ],
+          "n_success": 11
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 293.35171,
+            "high_hz": 363.19736,
+            "n": 11,
+            "width_cents": 369.7467771331231
+          },
+          "all_intervals": [
+            {
+              "low_hz": 293.35171,
+              "high_hz": 363.19736,
+              "n": 11,
+              "width_cents": 369.7467771331231
+            }
+          ],
+          "n_success": 11
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": {
+            "low_hz": 370.18193,
+            "high_hz": 370.18193,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 370.18193,
+              "high_hz": 370.18193,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "5000.0": {
+          "longest": {
+            "low_hz": 370.18193,
+            "high_hz": 377.16649,
+            "n": 2,
+            "width_cents": 32.36043546888132
+          },
+          "all_intervals": [
+            {
+              "low_hz": 370.18193,
+              "high_hz": 377.16649,
+              "n": 2,
+              "width_cents": 32.36043546888132
+            }
+          ],
+          "n_success": 2
+        },
+        "6000.0": {
+          "longest": {
+            "low_hz": 363.19736,
+            "high_hz": 377.16649,
+            "n": 3,
+            "width_cents": 65.3373443577021
+          },
+          "all_intervals": [
+            {
+              "low_hz": 363.19736,
+              "high_hz": 377.16649,
+              "n": 3,
+              "width_cents": 65.3373443577021
+            }
+          ],
+          "n_success": 3
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 356.2128,
+            "high_hz": 384.15105,
+            "n": 5,
+            "width_cents": 130.7212060992448
+          },
+          "all_intervals": [
+            {
+              "low_hz": 356.2128,
+              "high_hz": 384.15105,
+              "n": 5,
+              "width_cents": 130.7212060992448
+            }
+          ],
+          "n_success": 5
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 349.22823,
+            "high_hz": 384.15105,
+            "n": 6,
+            "width_cents": 165.00421497997422
+          },
+          "all_intervals": [
+            {
+              "low_hz": 349.22823,
+              "high_hz": 384.15105,
+              "n": 6,
+              "width_cents": 165.00421497997422
+            }
+          ],
+          "n_success": 6
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 342.24367,
+            "high_hz": 384.15105,
+            "n": 7,
+            "width_cents": 199.97980650236835
+          },
+          "all_intervals": [
+            {
+              "low_hz": 342.24367,
+              "high_hz": 384.15105,
+              "n": 7,
+              "width_cents": 199.97980650236835
+            }
+          ],
+          "n_success": 7
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 342.24367,
+            "high_hz": 384.15105,
+            "n": 7,
+            "width_cents": 199.97980650236835
+          },
+          "all_intervals": [
+            {
+              "low_hz": 342.24367,
+              "high_hz": 384.15105,
+              "n": 7,
+              "width_cents": 199.97980650236835
+            }
+          ],
+          "n_success": 7
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 335.2591,
+            "high_hz": 384.15105,
+            "n": 8,
+            "width_cents": 235.67664597535145
+          },
+          "all_intervals": [
+            {
+              "low_hz": 335.2591,
+              "high_hz": 384.15105,
+              "n": 8,
+              "width_cents": 235.67664597535145
+            }
+          ],
+          "n_success": 8
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 335.2591,
+            "high_hz": 384.15105,
+            "n": 8,
+            "width_cents": 235.67664597535145
+          },
+          "all_intervals": [
+            {
+              "low_hz": 335.2591,
+              "high_hz": 384.15105,
+              "n": 8,
+              "width_cents": 235.67664597535145
+            }
+          ],
+          "n_success": 8
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 335.2591,
+            "high_hz": 384.15105,
+            "n": 8,
+            "width_cents": 235.67664597535145
+          },
+          "all_intervals": [
+            {
+              "low_hz": 335.2591,
+              "high_hz": 384.15105,
+              "n": 8,
+              "width_cents": 235.67664597535145
+            }
+          ],
+          "n_success": 8
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 328.27454,
+            "high_hz": 377.16649,
+            "n": 8,
+            "width_cents": 240.35836788696042
+          },
+          "all_intervals": [
+            {
+              "low_hz": 328.27454,
+              "high_hz": 377.16649,
+              "n": 8,
+              "width_cents": 240.35836788696042
+            }
+          ],
+          "n_success": 8
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 328.27454,
+            "high_hz": 377.16649,
+            "n": 8,
+            "width_cents": 240.35836788696042
+          },
+          "all_intervals": [
+            {
+              "low_hz": 328.27454,
+              "high_hz": 377.16649,
+              "n": 8,
+              "width_cents": 240.35836788696042
+            }
+          ],
+          "n_success": 8
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 328.27454,
+            "high_hz": 377.16649,
+            "n": 8,
+            "width_cents": 240.35836788696042
+          },
+          "all_intervals": [
+            {
+              "low_hz": 328.27454,
+              "high_hz": 377.16649,
+              "n": 8,
+              "width_cents": 240.35836788696042
+            }
+          ],
+          "n_success": 8
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 321.28997,
+            "high_hz": 370.18193,
+            "n": 8,
+            "width_cents": 245.23023582445057
+          },
+          "all_intervals": [
+            {
+              "low_hz": 321.28997,
+              "high_hz": 370.18193,
+              "n": 8,
+              "width_cents": 245.23023582445057
+            }
+          ],
+          "n_success": 8
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 321.28997,
+            "high_hz": 370.18193,
+            "n": 8,
+            "width_cents": 245.23023582445057
+          },
+          "all_intervals": [
+            {
+              "low_hz": 321.28997,
+              "high_hz": 370.18193,
+              "n": 8,
+              "width_cents": 245.23023582445057
+            }
+          ],
+          "n_success": 8
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 314.30541,
+            "high_hz": 363.19736,
+            "n": 8,
+            "width_cents": 250.3039334626392
+          },
+          "all_intervals": [
+            {
+              "low_hz": 314.30541,
+              "high_hz": 363.19736,
+              "n": 8,
+              "width_cents": 250.3039334626392
+            }
+          ],
+          "n_success": 8
+        }
+      }
+    }
+  },
+  "trombone_a4": {
+    "target_hz": 440.0,
+    "n": 768,
+    "counts": {
+      "no_sustain": 352,
+      "other": 318,
+      "unstable": 17,
+      "target": 81
+    },
+    "minimum_pressure_pa": 7000.0,
+    "by_tolerance_cents": {
+      "75": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 466.4,
+            "high_hz": 466.4,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 466.4,
+              "high_hz": 466.4,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 431.2,
+            "high_hz": 466.4,
+            "n": 5,
+            "width_cents": 135.85273253758893
+          },
+          "all_intervals": [
+            {
+              "low_hz": 431.2,
+              "high_hz": 466.4,
+              "n": 5,
+              "width_cents": 135.85273253758893
+            }
+          ],
+          "n_success": 5
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 466.4,
+            "n": 7,
+            "width_cents": 207.99792346267412
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 466.4,
+              "n": 7,
+              "width_cents": 207.99792346267412
+            }
+          ],
+          "n_success": 7
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 466.4,
+            "n": 7,
+            "width_cents": 207.99792346267412
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 466.4,
+              "n": 7,
+              "width_cents": 207.99792346267412
+            }
+          ],
+          "n_success": 7
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 457.6,
+            "n": 6,
+            "width_cents": 175.02103975614583
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 457.6,
+              "n": 6,
+              "width_cents": 175.02103975614583
+            }
+          ],
+          "n_success": 6
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 404.8,
+            "high_hz": 457.6,
+            "n": 7,
+            "width_cents": 212.25331450089536
+          },
+          "all_intervals": [
+            {
+              "low_hz": 404.8,
+              "high_hz": 457.6,
+              "n": 7,
+              "width_cents": 212.25331450089536
+            }
+          ],
+          "n_success": 7
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 404.8,
+            "high_hz": 448.8,
+            "n": 6,
+            "width_cents": 178.6360630973793
+          },
+          "all_intervals": [
+            {
+              "low_hz": 404.8,
+              "high_hz": 448.8,
+              "n": 6,
+              "width_cents": 178.6360630973793
+            }
+          ],
+          "n_success": 6
+        }
+      },
+      "25": {
+        "500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "1500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "2500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "3500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "4500.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "5000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "6000.0": {
+          "longest": null,
+          "all_intervals": [],
+          "n_success": 0
+        },
+        "7000.0": {
+          "longest": {
+            "low_hz": 466.4,
+            "high_hz": 466.4,
+            "n": 1,
+            "width_cents": 0.0
+          },
+          "all_intervals": [
+            {
+              "low_hz": 466.4,
+              "high_hz": 466.4,
+              "n": 1,
+              "width_cents": 0.0
+            }
+          ],
+          "n_success": 1
+        },
+        "8000.0": {
+          "longest": {
+            "low_hz": 448.8,
+            "high_hz": 466.4,
+            "n": 3,
+            "width_cents": 66.59413511004408
+          },
+          "all_intervals": [
+            {
+              "low_hz": 448.8,
+              "high_hz": 466.4,
+              "n": 3,
+              "width_cents": 66.59413511004408
+            }
+          ],
+          "n_success": 3
+        },
+        "9000.0": {
+          "longest": {
+            "low_hz": 440.0,
+            "high_hz": 475.2,
+            "n": 5,
+            "width_cents": 133.23757486649274
+          },
+          "all_intervals": [
+            {
+              "low_hz": 440.0,
+              "high_hz": 475.2,
+              "n": 5,
+              "width_cents": 133.23757486649274
+            }
+          ],
+          "n_success": 5
+        },
+        "10000.0": {
+          "longest": {
+            "low_hz": 431.2,
+            "high_hz": 475.2,
+            "n": 6,
+            "width_cents": 168.21318965791258
+          },
+          "all_intervals": [
+            {
+              "low_hz": 431.2,
+              "high_hz": 475.2,
+              "n": 6,
+              "width_cents": 168.21318965791258
+            }
+          ],
+          "n_success": 6
+        },
+        "11000.0": {
+          "longest": {
+            "low_hz": 431.2,
+            "high_hz": 475.2,
+            "n": 6,
+            "width_cents": 168.21318965791258
+          },
+          "all_intervals": [
+            {
+              "low_hz": 431.2,
+              "high_hz": 475.2,
+              "n": 6,
+              "width_cents": 168.21318965791258
+            }
+          ],
+          "n_success": 6
+        },
+        "12000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "13000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "14000.0": {
+          "longest": {
+            "low_hz": 422.4,
+            "high_hz": 475.2,
+            "n": 7,
+            "width_cents": 203.91000173077484
+          },
+          "all_intervals": [
+            {
+              "low_hz": 422.4,
+              "high_hz": 475.2,
+              "n": 7,
+              "width_cents": 203.91000173077484
+            }
+          ],
+          "n_success": 7
+        },
+        "15000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 466.4,
+            "n": 7,
+            "width_cents": 207.99792346267412
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 466.4,
+              "n": 7,
+              "width_cents": 207.99792346267412
+            }
+          ],
+          "n_success": 7
+        },
+        "16000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 466.4,
+            "n": 7,
+            "width_cents": 207.99792346267412
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 466.4,
+              "n": 7,
+              "width_cents": 207.99792346267412
+            }
+          ],
+          "n_success": 7
+        },
+        "18000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 457.6,
+            "n": 6,
+            "width_cents": 175.02103975614583
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 457.6,
+              "n": 6,
+              "width_cents": 175.02103975614583
+            }
+          ],
+          "n_success": 6
+        },
+        "20000.0": {
+          "longest": {
+            "low_hz": 413.6,
+            "high_hz": 457.6,
+            "n": 6,
+            "width_cents": 175.02103975614583
+          },
+          "all_intervals": [
+            {
+              "low_hz": 413.6,
+              "high_hz": 457.6,
+              "n": 6,
+              "width_cents": 175.02103975614583
+            }
+          ],
+          "n_success": 6
+        },
+        "22000.0": {
+          "longest": {
+            "low_hz": 404.8,
+            "high_hz": 448.8,
+            "n": 6,
+            "width_cents": 178.6360630973793
+          },
+          "all_intervals": [
+            {
+              "low_hz": 404.8,
+              "high_hz": 448.8,
+              "n": 6,
+              "width_cents": 178.6360630973793
+            }
+          ],
+          "n_success": 6
+        }
+      }
+    }
+  }
+}
