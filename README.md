@@ -108,6 +108,10 @@ python src/render_serpent.py --preset data/performance_serpent_tuned.json
 
 [C4の発音判定（線形軸）](docs/figures/playability/allbrass_playability_c4_maps.png) · [C4の発音判定（対数軸）](docs/figures/playability/log/allbrass_c4_pressure_target_line.png) · [C4の発振周波数（対数軸）](docs/figures/playability/log/allbrass_c4_observed_frequency.png) · [B♭3とC4の最初の成功圧と発音幅](docs/figures/playability/allbrass_playability_common_pitch.png)
 
+## トランペットとトロンボーンの高いG
+
+トランペットの実音G5（第8倍音）と、トロンボーンの実音G4（短い第2ポジションの第7倍音）について、吹奏圧と唇の固有振動数を変えた発音範囲を比較しました。トランペットの実音E♭5・F5・G5の最低成功圧も、許容する音程差ごとに集計しています。 [比較結果と再現手順](docs/ja/HIGH_G_PLAYABILITY.md) · [発音範囲図](docs/figures/high_g/high_g_playability.png)
+
 ## BB♭チューバのシフト奏法と強奏
 
 上下唇を独立に動かすモデルで、下唇のリム接触がペダルB♭1の発音に与える影響を比較しました。上唇の固有振動数を60.3 Hzに固定した条件では、B♭1を維持できた最大の吹奏圧は拘束なし10.50 kPa、接触あり11.25 kPaでした。上唇を56 Hzに調整すると両条件とも掃引上端の12 kPaで維持できました。 [唇とリム接触のモデル](docs/ja/LIP_SHIFT_MODEL.md) · [非線形掃引の結果と再計算手順](docs/ja/TUBA_FF_SWEEP.md) · [発音範囲図](docs/figures/lip_shift/bb1_nonlinear_playability.png) · [最高成功圧と唇の設定幅](docs/figures/lip_shift/bb1_nonlinear_pressure_limit.png)

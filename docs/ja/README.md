@@ -11,6 +11,7 @@
 - [音声ファイルと再生成方法](../../samples/README.md)
 - [測定結果と検証レポート](../results/README.md)
 - [10楽器の発音範囲の比較と再現手順](PLAYABILITY.md)
+- [トランペットとトロンボーンの高いGの比較](HIGH_G_PLAYABILITY.md)
 
 ## 楽器別のノート
 

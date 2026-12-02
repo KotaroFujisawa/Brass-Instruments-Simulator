@@ -24,7 +24,11 @@ SCALE = [('Bb2',46,1),('C3',48,6),('D3',50,4),('Eb3',51,3),('F3',53,1),
 
 
 def slide_travel(position):
-    if position not in range(1,8):
+    try:
+        position = float(position)
+    except (TypeError, ValueError) as error:
+        raise ValueError('Slide position must be from 1 through 7.') from error
+    if not 1. <= position <= 7.:
         raise ValueError('Slide position must be from 1 through 7.')
     bb1 = 440*2**((34-69)/12)
     return C/(4*bb1)*(2**((position-1)/12)-1)
