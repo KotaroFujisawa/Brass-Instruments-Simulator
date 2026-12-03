@@ -108,6 +108,10 @@ python src/render_serpent.py --preset data/performance_serpent_tuned.json
 
 [C4の発音判定（線形軸）](docs/figures/playability/allbrass_playability_c4_maps.png) · [C4の発音判定（対数軸）](docs/figures/playability/log/allbrass_c4_pressure_target_line.png) · [C4の発振周波数（対数軸）](docs/figures/playability/log/allbrass_c4_observed_frequency.png) · [B♭3とC4の最初の成功圧と発音幅](docs/figures/playability/allbrass_playability_common_pitch.png)
 
+## B♭での二重発音
+
+トランペットの実音B♭4とトロンボーンの実音B♭3で、吹奏圧と唇の設定を変えました。カップ内圧とベルからの放射音を比較し、周期の交互変化や、アタック中に限って現れる成分を調べています。 [結果と再計算手順](docs/ja/DOUBLE_BUZZ.md) · [発振状態](docs/figures/doublebuzz/doublebuzz_state.png) · [波形とスペクトル](docs/figures/doublebuzz/doublebuzz_examples.png)
+
 ## トランペットとトロンボーンの高いG
 
 トランペットの実音G5（第8倍音）と、トロンボーンの実音G4（短い第2ポジションの第7倍音）について、吹奏圧と唇の固有振動数を変えた発音範囲を比較しました。トランペットの実音E♭5・F5・G5の最低成功圧も、許容する音程差ごとに集計しています。 [比較結果と再現手順](docs/ja/HIGH_G_PLAYABILITY.md) · [発音範囲図](docs/figures/high_g/high_g_playability.png)

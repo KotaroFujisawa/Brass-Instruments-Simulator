@@ -1,0 +1,3578 @@
+{
+  "duration_s": 0.62,
+  "sample_rate_hz": 96000,
+  "pipe_trim_m": {
+    "trumpet": -0.023,
+    "trombone": -0.067
+  },
+  "receiver_distance_m": 1.0,
+  "attack_s": 0.014,
+  "attack_boost": 0.22,
+  "attack_decay_s": 0.027,
+  "lip_rest_y_m": 2.7e-05,
+  "trials": [
+    {
+      "id": "trumpet_4kPa_475.48704Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 475.48704,
+      "blowing_pressure_kpa": 4.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.584923100002925,
+      "waveform": "trumpet_4kPa_475.48704Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.4250094851945,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999607969406,
+              "r_at_2t": 0.9999999477062129,
+              "rms_pa": 2395.3590540765304,
+              "dominant_peak_hz": 456.4250094851945,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.42512746812577,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999993908133116,
+              "r_at_2t": 0.9999991265012858,
+              "rms_pa": 0.2769196773873335,
+              "dominant_peak_hz": 456.42512746812577,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.4490793550199,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999727413325,
+              "r_at_2t": 0.9999999721275685,
+              "rms_pa": 2402.34417016521,
+              "dominant_peak_hz": 456.4490793550199,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.4488855393011,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999990571244912,
+              "r_at_2t": 0.9999981891154285,
+              "rms_pa": 0.278408426046145,
+              "dominant_peak_hz": 456.4488855393011,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.6995732198596,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9876305180539633,
+              "r_at_2t": 0.9655869163413338,
+              "rms_pa": 329.44492304693927,
+              "dominant_peak_hz": 456.6995732198596,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.6961652800463,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999379977319529,
+              "r_at_2t": 0.9979543269246067,
+              "rms_pa": 0.02684387081209352,
+              "dominant_peak_hz": 456.6961652800463,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.39400477115834,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999998439699104,
+              "r_at_2t": 0.9999999181399079,
+              "rms_pa": 2399.5844833303045,
+              "dominant_peak_hz": 456.39400477115834,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 456.39414246019084,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999990874638851,
+              "r_at_2t": 0.9999993346639388,
+              "rms_pa": 0.2779305920868546,
+              "dominant_peak_hz": 456.39414246019084,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_4kPa_484.81031Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 484.81031,
+      "blowing_pressure_kpa": 4.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.267123300000094,
+      "waveform": "trumpet_4kPa_484.81031Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.8488284619508,
+              "subharmonic_hz": 229.92475295090355,
+              "half_to_carrier": 0.07108515736561932,
+              "r_at_1t": 0.9831874022601887,
+              "r_at_2t": 0.9999999519644002,
+              "rms_pa": 2451.022959878864,
+              "dominant_peak_hz": 459.8488284619508,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.8489350609779,
+              "subharmonic_hz": 229.9240532206442,
+              "half_to_carrier": 0.0376282161217923,
+              "r_at_1t": 0.9619697298084305,
+              "r_at_2t": 0.99999896694649,
+              "rms_pa": 0.28227743497981833,
+              "dominant_peak_hz": 459.8489350609779,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.872434472628,
+              "subharmonic_hz": 229.93867157922153,
+              "half_to_carrier": 0.07117666799156863,
+              "r_at_1t": 0.9831267359907028,
+              "r_at_2t": 0.9999999590421622,
+              "rms_pa": 2442.353576733519,
+              "dominant_peak_hz": 459.872434472628,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.87221476853836,
+              "subharmonic_hz": 229.93729621047535,
+              "half_to_carrier": 0.03770283976481596,
+              "r_at_1t": 0.9620216403790152,
+              "r_at_2t": 0.9999982162348234,
+              "rms_pa": 0.2810683272112591,
+              "dominant_peak_hz": 459.87221476853836,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 460.57332243161613,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9624330498826792,
+              "r_at_2t": 0.8965487692312858,
+              "rms_pa": 184.62714807343536,
+              "dominant_peak_hz": 460.57332243161613,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 460.5693185523966,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9991678239247165,
+              "r_at_2t": 0.997593152127664,
+              "rms_pa": 0.015043413945601325,
+              "dominant_peak_hz": 460.5693185523966,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.81537109097786,
+              "subharmonic_hz": 229.90826502700548,
+              "half_to_carrier": 0.07119893976992833,
+              "r_at_1t": 0.9830384409948677,
+              "r_at_2t": 0.9999995115378337,
+              "rms_pa": 2442.835493521134,
+              "dominant_peak_hz": 459.81537109097786,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 459.81557957949383,
+              "subharmonic_hz": 229.90841586344524,
+              "half_to_carrier": 0.03768397602141232,
+              "r_at_1t": 0.9618859832686315,
+              "r_at_2t": 0.9999984725519302,
+              "rms_pa": 0.2811786116815207,
+              "dominant_peak_hz": 459.81557957949383,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_4.5kPa_494.13359Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 494.13359,
+      "blowing_pressure_kpa": 4.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.312679099995876,
+      "waveform": "trumpet_4.5kPa_494.13359Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.04715429049384,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9898790901605071,
+              "r_at_2t": 0.9993529771279205,
+              "rms_pa": 2938.6917482657364,
+              "dominant_peak_hz": 464.04715429049384,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.04732364852083,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9764563760381083,
+              "r_at_2t": 0.9977296213641673,
+              "rms_pa": 0.35817406461839607,
+              "dominant_peak_hz": 464.04732364852083,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.0719450170375,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9898688645797753,
+              "r_at_2t": 0.9994665408174214,
+              "rms_pa": 2933.566216771545,
+              "dominant_peak_hz": 464.0719450170375,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.0725279311387,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9770856858251553,
+              "r_at_2t": 0.9979776257532199,
+              "rms_pa": 0.3571995410964458,
+              "dominant_peak_hz": 464.0725279311387,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 466.60486127862987,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.996037101330638,
+              "r_at_2t": 0.9922367233081584,
+              "rms_pa": 926.0014685960707,
+              "dominant_peak_hz": 466.60486127862987,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 466.6251994795201,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9972798967333298,
+              "r_at_2t": 0.9944312960014188,
+              "rms_pa": 0.096558757589119,
+              "dominant_peak_hz": 466.6251994795201,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.0132879981579,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9895124297476078,
+              "r_at_2t": 0.9994441569302759,
+              "rms_pa": 2925.673946636504,
+              "dominant_peak_hz": 464.0132879981579,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 464.01389942750865,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9761669196974715,
+              "r_at_2t": 0.9978977087290491,
+              "rms_pa": 0.35507519345752675,
+              "dominant_peak_hz": 464.01389942750865,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_5kPa_503.45686Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 503.45686,
+      "blowing_pressure_kpa": 5.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.303612899995642,
+      "waveform": "trumpet_5kPa_503.45686Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 467.99178615345465,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9888089470695821,
+              "r_at_2t": 0.9986220437105016,
+              "rms_pa": 3309.6613146664636,
+              "dominant_peak_hz": 467.99178615345465,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 467.99153441410704,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9769810715815401,
+              "r_at_2t": 0.9959961093314011,
+              "rms_pa": 0.44117780781204213,
+              "dominant_peak_hz": 467.99153441410704,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 468.01810862162904,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.988642921582449,
+              "r_at_2t": 0.9987223967235794,
+              "rms_pa": 3317.9328556692926,
+              "dominant_peak_hz": 468.01810862162904,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 468.0181079456333,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9771839401479099,
+              "r_at_2t": 0.9963992947273049,
+              "rms_pa": 0.44141812709385053,
+              "dominant_peak_hz": 468.0181079456333,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 472.4948603738915,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9936313056835112,
+              "r_at_2t": 0.9868748299535743,
+              "rms_pa": 1392.0864956226144,
+              "dominant_peak_hz": 472.4948603738915,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 472.745352779484,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9875263581017557,
+              "r_at_2t": 0.980109287796893,
+              "rms_pa": 0.16840560745170807,
+              "dominant_peak_hz": 472.745352779484,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 467.94983065400936,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9886123838195446,
+              "r_at_2t": 0.9987584270250861,
+              "rms_pa": 3314.5460623888307,
+              "dominant_peak_hz": 467.94983065400936,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 467.950350306949,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9772269660413854,
+              "r_at_2t": 0.9964595737523566,
+              "rms_pa": 0.4411212152434722,
+              "dominant_peak_hz": 467.950350306949,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_6kPa_475.48704Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 475.48704,
+      "blowing_pressure_kpa": 6.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.23730420001084,
+      "waveform": "trumpet_6kPa_475.48704Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 462.00722107762044,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999999924621813,
+              "r_at_2t": 0.9999997432254917,
+              "rms_pa": 4645.428706324048,
+              "dominant_peak_hz": 462.00722107762044,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 462.0074133794245,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999988443768265,
+              "r_at_2t": 0.9999968914545032,
+              "rms_pa": 0.6411739093292925,
+              "dominant_peak_hz": 462.0074133794245,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 462.07691780212235,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999499535797,
+              "r_at_2t": 0.9999998337187396,
+              "rms_pa": 4621.725836979947,
+              "dominant_peak_hz": 462.07691780212235,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 462.07674183180484,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999987754580558,
+              "r_at_2t": 0.9999966720731314,
+              "rms_pa": 0.6362121317496439,
+              "dominant_peak_hz": 462.07674183180484,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 461.7484432215607,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9986857929854026,
+              "r_at_2t": 0.9953904612270115,
+              "rms_pa": 3820.576355714844,
+              "dominant_peak_hz": 461.7484432215607,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 462.09955377750737,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9977548366072125,
+              "r_at_2t": 0.9926295127108183,
+              "rms_pa": 0.5176777073457478,
+              "dominant_peak_hz": 462.09955377750737,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 461.93614068897784,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999150486596,
+              "r_at_2t": 0.999999704362285,
+              "rms_pa": 4628.452463952415,
+              "dominant_peak_hz": 461.93614068897784,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 461.9361641839325,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999991588378055,
+              "r_at_2t": 0.9999974267356913,
+              "rms_pa": 0.6374591064788336,
+              "dominant_peak_hz": 461.9361641839325,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.5kPa_456.84049Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.396592299992335,
+      "waveform": "trumpet_3.5kPa_456.84049Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "irregular",
+        "channel_classifications": {
+          "cup": "period_doubling",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "period_doubling",
+              "carrier_hz": 448.0104414784425,
+              "subharmonic_hz": 224.0104881684199,
+              "half_to_carrier": 0.1286715702139562,
+              "r_at_1t": 0.9590919581864631,
+              "r_at_2t": 0.9999999116141732,
+              "rms_pa": 1591.417368929226,
+              "dominant_peak_hz": 448.0104414784425,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.0107513124141,
+              "subharmonic_hz": 224.0176410985924,
+              "half_to_carrier": 0.06444644428600008,
+              "r_at_1t": 0.9709612081448749,
+              "r_at_2t": 0.9999991008267595,
+              "rms_pa": 0.17834937542165374,
+              "dominant_peak_hz": 896.0200971009926,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "period_doubling",
+              "carrier_hz": 448.0253826323842,
+              "subharmonic_hz": 224.01210261189564,
+              "half_to_carrier": 0.13014691363196954,
+              "r_at_1t": 0.9580235414952865,
+              "r_at_2t": 0.9999999736505377,
+              "rms_pa": 1590.918116382915,
+              "dominant_peak_hz": 448.0253826323842,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.0252468956748,
+              "subharmonic_hz": 224.0111630814841,
+              "half_to_carrier": 0.06517638644785531,
+              "r_at_1t": 0.9704083963312012,
+              "r_at_2t": 0.9999974076013379,
+              "rms_pa": 0.17841394799142074,
+              "dominant_peak_hz": 896.0518048000126,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "two_tones",
+              "carrier_hz": 446.4960521658699,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.5498951762852184,
+              "r_at_2t": -0.15807196206780177,
+              "rms_pa": 47.22583792871016,
+              "dominant_peak_hz": 82.17904575613775,
+              "two_tone_hz": 82.17904575613775
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.48607307044983,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9660211660344524,
+              "r_at_2t": 0.9096642304675374,
+              "rms_pa": 0.001982908686122614,
+              "dominant_peak_hz": 446.48607307044983,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 447.9734320938887,
+              "subharmonic_hz": 224.06427120654004,
+              "half_to_carrier": 0.09059655615751327,
+              "r_at_1t": 0.9774564150934264,
+              "r_at_2t": 0.9996262095688031,
+              "rms_pa": 1563.9390945124544,
+              "dominant_peak_hz": 447.9734320938887,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 447.9780387697517,
+              "subharmonic_hz": 224.3709825004068,
+              "half_to_carrier": 0.045162450864019106,
+              "r_at_1t": 0.9800692553632685,
+              "r_at_2t": 0.9990451772922124,
+              "rms_pa": 0.17275382085222898,
+              "dominant_peak_hz": 895.8775395273976,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_3kPa_242.40516Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 242.40516,
+      "blowing_pressure_kpa": 3.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.750261299996055,
+      "waveform": "trombone_3kPa_242.40516Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.11683778046614,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9951720874886568,
+              "r_at_2t": 0.9989864080286136,
+              "rms_pa": 1301.5808195651807,
+              "dominant_peak_hz": 233.11683778046614,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.1369133335316,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9865345540375742,
+              "r_at_2t": 0.9974932508055406,
+              "rms_pa": 0.271411168494738,
+              "dominant_peak_hz": 233.1369133335316,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.2274261731553,
+              "subharmonic_hz": 116.64982410637207,
+              "half_to_carrier": 0.03883741302319507,
+              "r_at_1t": 0.9927693961700107,
+              "r_at_2t": 0.999998208689376,
+              "rms_pa": 1463.2855082788165,
+              "dominant_peak_hz": 233.2274261731553,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.22772445824592,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9811800764020419,
+              "r_at_2t": 0.9999915713091568,
+              "rms_pa": 0.32299971128855504,
+              "dominant_peak_hz": 233.22772445824592,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 252.14707806145591,
+              "dominant_peak_hz": 39.014774460060174,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": 233.0618579028666,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.671765638219927,
+              "r_at_2t": 0.09979714275643331,
+              "rms_pa": 0.00344449136030445,
+              "dominant_peak_hz": 38.983451234655185,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.08324365178194,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999909356237898,
+              "r_at_2t": 0.9997298096686917,
+              "rms_pa": 418.6916288301617,
+              "dominant_peak_hz": 233.08324365178194,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 233.0812003306513,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9998076020459556,
+              "r_at_2t": 0.9993048070353757,
+              "rms_pa": 0.06830971999501818,
+              "dominant_peak_hz": 233.0812003306513,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_5kPa_265.71334Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 265.71334,
+      "blowing_pressure_kpa": 5.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.741828400001395,
+      "waveform": "trombone_5kPa_265.71334Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.53555335365706,
+              "subharmonic_hz": 120.47368700011536,
+              "half_to_carrier": 0.044679733700209175,
+              "r_at_1t": 0.9893300207957288,
+              "r_at_2t": 0.9996391310787194,
+              "rms_pa": 2738.8379734610394,
+              "dominant_peak_hz": 240.53555335365706,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.55137722827496,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9640660603291076,
+              "r_at_2t": 0.9981488563856922,
+              "rms_pa": 0.7403616995800746,
+              "dominant_peak_hz": 240.55137722827496,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.50523054776048,
+              "subharmonic_hz": 120.26261993192838,
+              "half_to_carrier": 0.04439380108974883,
+              "r_at_1t": 0.9889475697307858,
+              "r_at_2t": 0.9999996836947899,
+              "rms_pa": 2790.445622768451,
+              "dominant_peak_hz": 240.50523054776048,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.5054633608655,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.957283683060911,
+              "r_at_2t": 0.9999963570410922,
+              "rms_pa": 0.7723718781768532,
+              "dominant_peak_hz": 240.5054633608655,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 363.57822353967714,
+              "dominant_peak_hz": 39.18741401593756,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.009093644925841379,
+              "dominant_peak_hz": 244.664326260635,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 1518.414371568777,
+              "dominant_peak_hz": 244.44605417497917,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.3559313354094879,
+              "dominant_peak_hz": 244.6456469776248,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_4.5kPa_242.40516Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 242.40516,
+      "blowing_pressure_kpa": 4.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.705326700001024,
+      "waveform": "trombone_4.5kPa_242.40516Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.8439518512948,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999538741519,
+              "r_at_2t": 0.9999998464266534,
+              "rms_pa": 3079.785719088791,
+              "dominant_peak_hz": 234.8439518512948,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.84411520485136,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999996650095054,
+              "r_at_2t": 0.9999990028728255,
+              "rms_pa": 0.9813533800029345,
+              "dominant_peak_hz": 469.69451067386626,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.8687436069951,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999607938459,
+              "r_at_2t": 0.9999998697263797,
+              "rms_pa": 3083.147056057876,
+              "dominant_peak_hz": 234.8687436069951,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.8686808329437,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999997697218564,
+              "r_at_2t": 0.999999298079964,
+              "rms_pa": 0.9787105964442212,
+              "dominant_peak_hz": 469.7439837280452,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 235.46804522211409,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9600883099123895,
+              "r_at_2t": 0.8709156454989171,
+              "rms_pa": 1104.7965315419774,
+              "dominant_peak_hz": 235.46804522211409,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 235.46749724631388,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9785708437848325,
+              "r_at_2t": 0.9759738481666114,
+              "rms_pa": 0.21612767959288465,
+              "dominant_peak_hz": 235.46749724631388,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.80758607609613,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999998795859009,
+              "r_at_2t": 0.9999997047106645,
+              "rms_pa": 3095.556559992242,
+              "dominant_peak_hz": 234.80758607609613,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.8078477297621,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999993150669602,
+              "r_at_2t": 0.9999981469227962,
+              "rms_pa": 0.9901824015365097,
+              "dominant_peak_hz": 469.6204704878695,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_6kPa_265.71334Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 265.71334,
+      "blowing_pressure_kpa": 6.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.719309199994314,
+      "waveform": "trombone_6kPa_265.71334Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.18773963423723,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999993923469469,
+              "r_at_2t": 0.9999996575902943,
+              "rms_pa": 3741.586950908754,
+              "dominant_peak_hz": 240.18773963423723,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.18795015998697,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999956399928376,
+              "r_at_2t": 0.999996881841225,
+              "rms_pa": 1.1591333296802255,
+              "dominant_peak_hz": 480.3775421122275,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.2176974223335,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999503059434,
+              "r_at_2t": 0.9999998738268362,
+              "rms_pa": 3737.0436908968945,
+              "dominant_peak_hz": 240.2176974223335,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.2177962230114,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999995332836004,
+              "r_at_2t": 0.9999988058767618,
+              "rms_pa": 1.161236005464446,
+              "dominant_peak_hz": 480.4384131982437,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 432.9794292450082,
+              "dominant_peak_hz": 39.31560197309971,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.03927059665310936,
+              "dominant_peak_hz": 248.5636270389568,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.1620496894548,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9998523762167615,
+              "r_at_2t": 0.9999579146604416,
+              "rms_pa": 3708.785475647869,
+              "dominant_peak_hz": 240.1620496894548,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 240.16604161565581,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9991390422408803,
+              "r_at_2t": 0.9997665692267258,
+              "rms_pa": 1.1384251340569296,
+              "dominant_peak_hz": 480.3404670763105,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_3kPa_237.74352Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 237.74352,
+      "blowing_pressure_kpa": 3.0,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.813590999998269,
+      "waveform": "trombone_3kPa_237.74352Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.05185539906665,
+              "subharmonic_hz": 114.56577365759853,
+              "half_to_carrier": 0.03517169421581609,
+              "r_at_1t": 0.9958322839949145,
+              "r_at_2t": 0.9994040108667211,
+              "rms_pa": 1314.5691780316197,
+              "dominant_peak_hz": 232.05185539906665,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.0719854043165,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9893670877307645,
+              "r_at_2t": 0.9979048626199356,
+              "rms_pa": 0.2690779080038827,
+              "dominant_peak_hz": 232.0719854043165,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.93189692985933,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9996213171719465,
+              "r_at_2t": 0.9999945446267329,
+              "rms_pa": 1365.3211600246843,
+              "dominant_peak_hz": 231.93189692985933,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.93337427088204,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9991439511109245,
+              "r_at_2t": 0.9999856738659655,
+              "rms_pa": 0.2841745108629251,
+              "dominant_peak_hz": 231.93337427088204,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 252.67474868536914,
+              "dominant_peak_hz": 39.017415981598454,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": 231.4851857658566,
+              "subharmonic_hz": 112.01089636129345,
+              "half_to_carrier": 0.18231735086660408,
+              "r_at_1t": 0.6805924765934548,
+              "r_at_2t": 0.13379901202599512,
+              "rms_pa": 0.003517934999888691,
+              "dominant_peak_hz": 38.98477454900903,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.52118860269448,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999327922625817,
+              "r_at_2t": 0.9997826810130525,
+              "rms_pa": 530.8321614589319,
+              "dominant_peak_hz": 231.52118860269448,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.51200154528777,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9996910979855401,
+              "r_at_2t": 0.9988571702760591,
+              "rms_pa": 0.08733929808102202,
+              "dominant_peak_hz": 231.51200154528777,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.25kPa_456.84049Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.25,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.423444000000018,
+      "waveform": "trumpet_3.25kPa_456.84049Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "transient",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 663.112478314775,
+              "dominant_peak_hz": 446.0863567308707,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.05841254253444515,
+              "dominant_peak_hz": 446.0790939504269,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.4731068143865,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9990106697768906,
+              "r_at_2t": 0.9988489400359692,
+              "rms_pa": 1324.2247898527878,
+              "dominant_peak_hz": 446.4731068143865,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.4758504618383,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.995919440997228,
+              "r_at_2t": 0.9959649019584517,
+              "rms_pa": 0.1416560272392345,
+              "dominant_peak_hz": 446.4758504618383,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 37.23339497855862,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0005908373996357314,
+              "dominant_peak_hz": 445.87956524720914,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 130.71090685999235,
+              "dominant_peak_hz": 445.95957906854636,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.010121415289255432,
+              "dominant_peak_hz": 445.95891702166256,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_2.5kPa_237.74352Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 237.74352,
+      "blowing_pressure_kpa": 2.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.761379599993234,
+      "waveform": "trombone_2.5kPa_237.74352Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "no_sustain",
+        "channel_classifications": {
+          "cup": "no_sustain",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 12.816242316669818,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.01518889555766,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999606590430272,
+              "r_at_2t": 0.9998915650965343,
+              "rms_pa": 0.002017535494819609,
+              "dominant_peak_hz": 231.01518889555766,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 20.969053818690643,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.01538817395107,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999372702686605,
+              "r_at_2t": 0.9997436525716554,
+              "rms_pa": 0.0033080137439106304,
+              "dominant_peak_hz": 231.01538817395107,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 216.15482085393634,
+              "dominant_peak_hz": 38.972611237869174,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": 230.98839540057682,
+              "subharmonic_hz": 111.85287656311121,
+              "half_to_carrier": 0.5802404435949257,
+              "r_at_1t": 0.47724705561034986,
+              "r_at_2t": -0.4289511769081597,
+              "rms_pa": 0.0023848856890404573,
+              "dominant_peak_hz": 38.942735481445176,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 10.710798336327,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 230.9986212332811,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9978530835411301,
+              "r_at_2t": 0.9942436705924806,
+              "rms_pa": 0.0012492637753849377,
+              "dominant_peak_hz": 230.9986212332811,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.75kPa_456.84049Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.75,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.359769800008507,
+      "waveform": "trumpet_3.75kPa_456.84049Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "transient",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8357500874397,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999829744172357,
+              "r_at_2t": 0.9999999595282398,
+              "rms_pa": 1858.7087277918642,
+              "dominant_peak_hz": 448.8357500874397,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.83627692473044,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999822193244682,
+              "r_at_2t": 0.9999990581957054,
+              "rms_pa": 0.21600763501582035,
+              "dominant_peak_hz": 897.6776024681983,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.84875181758304,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999988136781597,
+              "r_at_2t": 0.9999999810884107,
+              "rms_pa": 1861.4943210295783,
+              "dominant_peak_hz": 448.84875181758304,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8485255908256,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999979897074444,
+              "r_at_2t": 0.9999977350097355,
+              "rms_pa": 0.21662064153674138,
+              "dominant_peak_hz": 897.7027754079139,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "two_tones",
+              "carrier_hz": 447.1214568434646,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9456288102347845,
+              "r_at_2t": 0.8553886308264788,
+              "rms_pa": 148.78746855358074,
+              "dominant_peak_hz": 447.1214568434646,
+              "two_tone_hz": 82.21824207207803
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 447.11718716975895,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9985624702329475,
+              "r_at_2t": 0.9959729572817437,
+              "rms_pa": 0.010832088262971185,
+              "dominant_peak_hz": 447.11718716975895,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8268955854899,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999752215029095,
+              "r_at_2t": 0.9999997422042372,
+              "rms_pa": 1864.3977734017549,
+              "dominant_peak_hz": 448.8268955854899,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.82715462667244,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9997451762669649,
+              "r_at_2t": 0.9999994750375443,
+              "rms_pa": 0.21703350052099357,
+              "dominant_peak_hz": 897.6631282471154,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_3.5kPa_237.74352Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 237.74352,
+      "blowing_pressure_kpa": 3.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.719869699998526,
+      "waveform": "trombone_3.5kPa_237.74352Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.910674803464,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999999767971368,
+              "r_at_2t": 0.9999999159670669,
+              "rms_pa": 1904.9211333520745,
+              "dominant_peak_hz": 232.910674803464,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.91078170246345,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999992853766875,
+              "r_at_2t": 0.9999989422611998,
+              "rms_pa": 0.45418260850643777,
+              "dominant_peak_hz": 232.91078170246345,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.9262729608871,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999999691650996,
+              "r_at_2t": 0.9999999503665851,
+              "rms_pa": 1903.7370085554562,
+              "dominant_peak_hz": 232.9262729608871,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.9265011026459,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999995823549257,
+              "r_at_2t": 0.9999992904822665,
+              "rms_pa": 0.45473855435800686,
+              "dominant_peak_hz": 232.9265011026459,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 291.44198700951125,
+              "dominant_peak_hz": 39.06981702117155,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.01519283435556,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.958960947157248,
+              "r_at_2t": 0.8832618448258008,
+              "rms_pa": 0.011190969560314361,
+              "dominant_peak_hz": 232.01519283435556,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.87108782992044,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9998708298068125,
+              "r_at_2t": 0.9999487787407745,
+              "rms_pa": 1877.4885123181552,
+              "dominant_peak_hz": 232.87108782992044,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 232.87330326453966,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9997322879535251,
+              "r_at_2t": 0.9998252369299867,
+              "rms_pa": 0.44247167491895156,
+              "dominant_peak_hz": 232.87330326453966,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.75kPa_461.50212Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 461.50212,
+      "blowing_pressure_kpa": 3.75,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.35937739998917,
+      "waveform": "trumpet_3.75kPa_461.50212Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "transient",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.69389904344405,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9998750426411895,
+              "r_at_2t": 0.9999999493183466,
+              "rms_pa": 1941.5173590171516,
+              "dominant_peak_hz": 450.69389904344405,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.69430022296945,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9998631112721996,
+              "r_at_2t": 0.9999991933824433,
+              "rms_pa": 0.22583392765683027,
+              "dominant_peak_hz": 901.3827682099709,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.70392098235106,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.99998075901355,
+              "r_at_2t": 0.9999999805666264,
+              "rms_pa": 1942.7507716100215,
+              "dominant_peak_hz": 450.70392098235106,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.70365593014094,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999786552249569,
+              "r_at_2t": 0.9999978875603106,
+              "rms_pa": 0.2264075150453226,
+              "dominant_peak_hz": 901.401771920437,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "two_tones",
+              "carrier_hz": 449.42152710119166,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9395913830165666,
+              "r_at_2t": 0.838193187950411,
+              "rms_pa": 140.39362741635486,
+              "dominant_peak_hz": 449.42152710119166,
+              "two_tone_hz": 82.2092597021683
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 449.4180595100965,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.998421086911584,
+              "r_at_2t": 0.9955738369344892,
+              "rms_pa": 0.01023332536830308,
+              "dominant_peak_hz": 449.4180595100965,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.69732515309926,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9992850368555667,
+              "r_at_2t": 0.9999996676227566,
+              "rms_pa": 1942.7416013842217,
+              "dominant_peak_hz": 450.69732515309926,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 450.6977571420571,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9992249505050366,
+              "r_at_2t": 0.9999994714066106,
+              "rms_pa": 0.22610934785918382,
+              "dominant_peak_hz": 901.3928544423642,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_4.5kPa_263.38253Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 263.38253,
+      "blowing_pressure_kpa": 4.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.743401800005813,
+      "waveform": "trombone_4.5kPa_263.38253Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.510790243849,
+              "subharmonic_hz": 117.96626202568348,
+              "half_to_carrier": 0.05116587995497637,
+              "r_at_1t": 0.9932175716441599,
+              "r_at_2t": 0.9988249368008457,
+              "rms_pa": 2421.7314625599297,
+              "dominant_peak_hz": 239.510790243849,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.54139763443237,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9895136520179971,
+              "r_at_2t": 0.99628283794681,
+              "rms_pa": 0.6349885409575453,
+              "dominant_peak_hz": 239.54139763443237,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.37415346665782,
+              "subharmonic_hz": 119.65335393981648,
+              "half_to_carrier": 0.045876855233707964,
+              "r_at_1t": 0.9941481910376562,
+              "r_at_2t": 0.999999478972907,
+              "rms_pa": 2530.5192019449732,
+              "dominant_peak_hz": 239.37415346665782,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.37470534655156,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.989985219926518,
+              "r_at_2t": 0.9999964272099937,
+              "rms_pa": 0.694571818594079,
+              "dominant_peak_hz": 239.37470534655156,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 339.34265453581776,
+              "dominant_peak_hz": 39.138082994877784,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "two_tones",
+              "carrier_hz": 242.52660743270388,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.8628882545635884,
+              "r_at_2t": 0.6167538686655863,
+              "rms_pa": 0.006903630192026976,
+              "dominant_peak_hz": 242.52660743270388,
+              "two_tone_hz": 39.09310536204678
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 242.56538334605068,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9992852302201761,
+              "r_at_2t": 0.9990924852923564,
+              "rms_pa": 1110.0408848750812,
+              "dominant_peak_hz": 242.56538334605068,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 242.58660147328615,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9996643315737718,
+              "r_at_2t": 0.99869638083114,
+              "rms_pa": 0.23635823388355348,
+              "dominant_peak_hz": 242.58660147328615,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.5kPa_456.84049Hz_r0.925",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.5,
+      "lower_frequency_ratio": 0.925,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 28.904448400004185,
+      "waveform": "trumpet_3.5kPa_456.84049Hz_r0.925.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "no_sustain",
+        "channel_classifications": {
+          "cup": "no_sustain",
+          "radiation": "other"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 10.556611196863605,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0008067802960862559,
+              "dominant_peak_hz": 436.41898168779323,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 16.454313549530074,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0012589570063414384,
+              "dominant_peak_hz": 436.4342478878232,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 40.43318231478983,
+              "dominant_peak_hz": 82.20992784801041,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0005499153572019609,
+              "dominant_peak_hz": 436.2364114132544,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 6.918816285626822,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0005287195783111317,
+              "dominant_peak_hz": 436.3573246875267,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_3kPa_237.74352Hz_r0.925",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 237.74352,
+      "blowing_pressure_kpa": 3.0,
+      "lower_frequency_ratio": 0.925,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 12.243687399997725,
+      "waveform": "trombone_3kPa_237.74352Hz_r0.925.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 227.89186502533454,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999923958481836,
+              "r_at_2t": 0.9999768566697085,
+              "rms_pa": 61.482768477710216,
+              "dominant_peak_hz": 227.89186502533454,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 227.88870724947847,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999796751267728,
+              "r_at_2t": 0.9999628088341256,
+              "rms_pa": 0.009710075808576751,
+              "dominant_peak_hz": 227.88870724947847,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 227.87634941700773,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999999512508939,
+              "r_at_2t": 0.9999980895511271,
+              "rms_pa": 147.3913076309725,
+              "dominant_peak_hz": 227.87634941700773,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 227.87668472041315,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999757794437326,
+              "r_at_2t": 0.99995367134681,
+              "rms_pa": 0.023308198027726577,
+              "dominant_peak_hz": 227.87668472041315,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 250.99026379213564,
+              "dominant_peak_hz": 39.03556646303142,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "two_tones",
+              "carrier_hz": 227.86081013193325,
+              "subharmonic_hz": 112.17900880477484,
+              "half_to_carrier": 0.37676946136678335,
+              "r_at_1t": 0.50389390346307,
+              "r_at_2t": -0.3543992903177234,
+              "rms_pa": 0.0028547676300563086,
+              "dominant_peak_hz": 38.998380578538004,
+              "two_tone_hz": 38.998380578538004
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "no_sustain",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 26.30454221317466,
+              "dominant_peak_hz": null,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 227.88112118745684,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999626788471173,
+              "r_at_2t": 0.9999144492390465,
+              "rms_pa": 0.004131994896090367,
+              "dominant_peak_hz": 227.88112118745684,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.4kPa_456.84049Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.4,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.485576600010972,
+      "waveform": "trumpet_3.4kPa_456.84049Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "irregular",
+        "channel_classifications": {
+          "cup": "period_doubling",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "period_doubling",
+              "carrier_hz": 447.2281830968505,
+              "subharmonic_hz": 223.67222324017087,
+              "half_to_carrier": 0.12400411160072511,
+              "r_at_1t": 0.9646702721952428,
+              "r_at_2t": 0.9999954222058846,
+              "rms_pa": 1474.8034572098093,
+              "dominant_peak_hz": 447.2281830968505,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 447.22829544785805,
+              "subharmonic_hz": 223.71976500526654,
+              "half_to_carrier": 0.061727226793305154,
+              "r_at_1t": 0.9769985679629679,
+              "r_at_2t": 0.999993915566967,
+              "rms_pa": 0.16176488651408832,
+              "dominant_peak_hz": 447.22829544785805,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "period_doubling",
+              "carrier_hz": 447.2461554696677,
+              "subharmonic_hz": 223.63108371523677,
+              "half_to_carrier": 0.13549298310519384,
+              "r_at_1t": 0.9574893340295377,
+              "r_at_2t": 0.9999999622560348,
+              "rms_pa": 1467.1591955018068,
+              "dominant_peak_hz": 447.2461554696677,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 447.2466666193611,
+              "subharmonic_hz": 223.63439483834256,
+              "half_to_carrier": 0.0674397232881799,
+              "r_at_1t": 0.9738693019890403,
+              "r_at_2t": 0.99999779060269,
+              "rms_pa": 0.16006789593001328,
+              "dominant_peak_hz": 447.2466666193611,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 40.85245337468942,
+              "dominant_peak_hz": 82.15934509129384,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 0.0011016620315955166,
+              "dominant_peak_hz": 446.2507424512636,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.7868090999468,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9946603090298233,
+              "r_at_2t": 0.9986082836457544,
+              "rms_pa": 1138.038078934666,
+              "dominant_peak_hz": 446.7868090999468,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.7951587755583,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9916392019132821,
+              "r_at_2t": 0.9968371002588183,
+              "rms_pa": 0.11752992867177672,
+              "dominant_peak_hz": 446.7951587755583,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_2.75kPa_237.74352Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 237.74352,
+      "blowing_pressure_kpa": 2.75,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.757509100003517,
+      "waveform": "trombone_2.75kPa_237.74352Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.25799385730252,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999908935571868,
+              "r_at_2t": 0.9999702353659863,
+              "rms_pa": 223.39388459377147,
+              "dominant_peak_hz": 231.25799385730252,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.2577099927299,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.99996059854587,
+              "r_at_2t": 0.9998785137151869,
+              "rms_pa": 0.03531683810596068,
+              "dominant_peak_hz": 231.2577099927299,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.30487913309847,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9997952194769237,
+              "r_at_2t": 0.9996733146822661,
+              "rms_pa": 710.9905456760843,
+              "dominant_peak_hz": 231.30487913309847,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.29069626589896,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9986429930382557,
+              "r_at_2t": 0.9988725270803172,
+              "rms_pa": 0.12520166569331528,
+              "dominant_peak_hz": 231.29069626589896,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 235.0905236147005,
+              "dominant_peak_hz": 38.9941064790999,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "other",
+              "carrier_hz": 231.2158065220542,
+              "subharmonic_hz": 111.93770514521529,
+              "half_to_carrier": 0.32869689559584564,
+              "r_at_1t": 0.5377243827849505,
+              "r_at_2t": -0.25968484304838363,
+              "rms_pa": 0.0027429380734309795,
+              "dominant_peak_hz": 38.96475310071244,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.25679283164143,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9958054656971888,
+              "r_at_2t": 0.9884884659700057,
+              "rms_pa": 65.23993321595755,
+              "dominant_peak_hz": 231.25679283164143,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.25459361653063,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999526297136672,
+              "r_at_2t": 0.9998910492930552,
+              "rms_pa": 0.010166257892148058,
+              "dominant_peak_hz": 231.25459361653063,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trumpet_3.6kPa_456.84049Hz_r1",
+      "instrument": "trumpet",
+      "target_hz": 466.1637615180899,
+      "lip_frequency_hz": 456.84049,
+      "blowing_pressure_kpa": 3.6,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 3.7202380952380953e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 25.374773799994728,
+      "waveform": "trumpet_3.6kPa_456.84049Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "transient",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8575327085022,
+              "subharmonic_hz": 224.4305046464362,
+              "half_to_carrier": 0.10804563827876955,
+              "r_at_1t": 0.9682273295069816,
+              "r_at_2t": 0.9999999638363712,
+              "rms_pa": 1720.0134734285036,
+              "dominant_peak_hz": 448.8575327085022,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8581506917629,
+              "subharmonic_hz": 224.43543003348012,
+              "half_to_carrier": 0.054499033073561416,
+              "r_at_1t": 0.972660913988908,
+              "r_at_2t": 0.9999992153288362,
+              "rms_pa": 0.19784084912631006,
+              "dominant_peak_hz": 897.7213211805262,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.87095293255743,
+              "subharmonic_hz": 224.43561735565171,
+              "half_to_carrier": 0.10842125297942164,
+              "r_at_1t": 0.9679811364458509,
+              "r_at_2t": 0.9999999814645986,
+              "rms_pa": 1722.1043853426677,
+              "dominant_peak_hz": 448.87095293255743,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.87045977208624,
+              "subharmonic_hz": 224.43805054746142,
+              "half_to_carrier": 0.05468915863074281,
+              "r_at_1t": 0.9725848820109741,
+              "r_at_2t": 0.9999976974324744,
+              "rms_pa": 0.19801287846132826,
+              "dominant_peak_hz": 897.7484416525581,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "two_tones",
+              "carrier_hz": 446.8101690690104,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.7455940364971974,
+              "r_at_2t": 0.3407444339403234,
+              "rms_pa": 65.0962105348676,
+              "dominant_peak_hz": 446.8101690690104,
+              "two_tone_hz": 82.19443123191056
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 446.8168566794329,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9903907466695205,
+              "r_at_2t": 0.9740824087319675,
+              "rms_pa": 0.0038647053356820095,
+              "dominant_peak_hz": 446.8168566794329,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.83991613484847,
+              "subharmonic_hz": 224.42730778904865,
+              "half_to_carrier": 0.09850436384107823,
+              "r_at_1t": 0.9735405986704451,
+              "r_at_2t": 0.9999969297413998,
+              "rms_pa": 1717.5064982833826,
+              "dominant_peak_hz": 448.83991613484847,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 448.8400214690764,
+              "subharmonic_hz": 224.479645636281,
+              "half_to_carrier": 0.04961482308270355,
+              "r_at_1t": 0.9758296907010923,
+              "r_at_2t": 0.9999970669609798,
+              "rms_pa": 0.19746111069264735,
+              "dominant_peak_hz": 897.683845668127,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_4.5kPa_261.05171Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 261.05171,
+      "blowing_pressure_kpa": 4.5,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.74509240000043,
+      "waveform": "trombone_4.5kPa_261.05171Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.71968656930693,
+              "subharmonic_hz": 119.29510264665814,
+              "half_to_carrier": 0.042397666731134556,
+              "r_at_1t": 0.992653564555877,
+              "r_at_2t": 0.9999991484954194,
+              "rms_pa": 2666.3918414928594,
+              "dominant_peak_hz": 238.71968656930693,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.7204379303923,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9797051475206151,
+              "r_at_2t": 0.9999900285177887,
+              "rms_pa": 0.758498886375612,
+              "dominant_peak_hz": 238.7204379303923,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.73593887122888,
+              "subharmonic_hz": 119.39023415106331,
+              "half_to_carrier": 0.04212684623183901,
+              "r_at_1t": 0.9926333533188008,
+              "r_at_2t": 0.9999999678581335,
+              "rms_pa": 2662.9447945801453,
+              "dominant_peak_hz": 238.73593887122888,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.73638646174234,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9796178485474206,
+              "r_at_2t": 0.9999984506320837,
+              "rms_pa": 0.7574274383246362,
+              "dominant_peak_hz": 238.73638646174234,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 341.2572597687669,
+              "dominant_peak_hz": 39.14170339491526,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "two_tones",
+              "carrier_hz": 242.06599888838954,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9376797146797343,
+              "r_at_2t": 0.8231717398572194,
+              "rms_pa": 0.010379591920169151,
+              "dominant_peak_hz": 242.06599888838954,
+              "two_tone_hz": 39.09900892226123
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.2255168654727,
+              "subharmonic_hz": 117.32775250977475,
+              "half_to_carrier": 0.042484871195273326,
+              "r_at_1t": 0.9934168599233525,
+              "r_at_2t": 0.9966700448880047,
+              "rms_pa": 2283.206532596151,
+              "dominant_peak_hz": 239.2255168654727,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 239.37127300290635,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9870098275115398,
+              "r_at_2t": 0.9907672345506238,
+              "rms_pa": 0.5934843876963976,
+              "dominant_peak_hz": 239.37127300290635,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_4kPa_270.37498Hz_r0.925",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 270.37498,
+      "blowing_pressure_kpa": 4.0,
+      "lower_frequency_ratio": 0.925,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 12.226384299996425,
+      "waveform": "trombone_4kPa_270.37498Hz_r0.925.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 237.44133650468345,
+              "subharmonic_hz": 118.85827167928372,
+              "half_to_carrier": 0.04128463995314482,
+              "r_at_1t": 0.995078166967106,
+              "r_at_2t": 0.999973172469527,
+              "rms_pa": 2414.990011008223,
+              "dominant_peak_hz": 237.44133650468345,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 237.44241444351206,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9962854572123039,
+              "r_at_2t": 0.9998117194864719,
+              "rms_pa": 0.6905121709887015,
+              "dominant_peak_hz": 474.8851449020165,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 237.45822763528062,
+              "subharmonic_hz": 118.70773721226749,
+              "half_to_carrier": 0.04186905144898924,
+              "r_at_1t": 0.9951143114538251,
+              "r_at_2t": 0.9999999176681525,
+              "rms_pa": 2406.9466556785314,
+              "dominant_peak_hz": 237.45822763528062,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 237.45831673457093,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9962730783192598,
+              "r_at_2t": 0.9999985700057792,
+              "rms_pa": 0.6886388271598803,
+              "dominant_peak_hz": 474.91792319547136,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 311.23349078704626,
+              "dominant_peak_hz": 39.11119883326394,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "two_tones",
+              "carrier_hz": 239.44504004359877,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.8909765865383851,
+              "r_at_2t": 0.6952088452015275,
+              "rms_pa": 0.007118559596012114,
+              "dominant_peak_hz": 239.44504004359877,
+              "two_tone_hz": 39.07321033160999
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.33812165310343,
+              "subharmonic_hz": 116.16447613059152,
+              "half_to_carrier": 0.025594294812109147,
+              "r_at_1t": 0.9949117694308561,
+              "r_at_2t": 0.9964952730915543,
+              "rms_pa": 1843.1525026961356,
+              "dominant_peak_hz": 238.33812165310343,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 238.54006682818263,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9918087141945439,
+              "r_at_2t": 0.9889248731826401,
+              "rms_pa": 0.45552552535065005,
+              "dominant_peak_hz": 238.54006682818263,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_3.1kPa_246.48409Hz_r1",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 246.48409,
+      "blowing_pressure_kpa": 3.1,
+      "lower_frequency_ratio": 1.0,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 10.87193350000598,
+      "waveform": "trombone_3.1kPa_246.48409Hz_r1.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "ordinary_target",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "ordinary_target"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.16523036232218,
+              "subharmonic_hz": 115.4823398749811,
+              "half_to_carrier": 0.03683369585781015,
+              "r_at_1t": 0.9939088176574403,
+              "r_at_2t": 0.9991426684646298,
+              "rms_pa": 1437.4916731562773,
+              "dominant_peak_hz": 234.16523036232218,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.19805086247894,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9834795800586039,
+              "r_at_2t": 0.9979407410051008,
+              "rms_pa": 0.3148572250226734,
+              "dominant_peak_hz": 234.19805086247894,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.16439827362524,
+              "subharmonic_hz": 117.23001164848462,
+              "half_to_carrier": 0.03902541175262219,
+              "r_at_1t": 0.9930695196500031,
+              "r_at_2t": 0.9999991323560052,
+              "rms_pa": 1597.7508399683948,
+              "dominant_peak_hz": 234.16439827362524,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.16518672805904,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9805496257908259,
+              "r_at_2t": 0.9999949829894378,
+              "rms_pa": 0.3717093655341595,
+              "dominant_peak_hz": 234.16518672805904,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 258.46898554514735,
+              "dominant_peak_hz": 39.02207568345564,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "irregular",
+              "carrier_hz": 234.48625034050656,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.691414593850362,
+              "r_at_2t": 0.14836625358394898,
+              "rms_pa": 0.0036191159633856703,
+              "dominant_peak_hz": 38.99192573982974,
+              "two_tone_hz": null
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.51059048979977,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.999922155631099,
+              "r_at_2t": 0.9997598694892781,
+              "rms_pa": 470.09409893755327,
+              "dominant_peak_hz": 234.51059048979977,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 234.5086299970124,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9997854672150619,
+              "r_at_2t": 0.999215400393186,
+              "rms_pa": 0.07856695123137364,
+              "dominant_peak_hz": 234.5086299970124,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trombone_4.5kPa_223.75861Hz_r1.65",
+      "instrument": "trombone",
+      "target_hz": 233.08188075904496,
+      "lip_frequency_hz": 223.75861,
+      "blowing_pressure_kpa": 4.5,
+      "lower_frequency_ratio": 1.65,
+      "duration_s": 0.62,
+      "time_step_s": 8.680555555555556e-07,
+      "fallbacks": 0,
+      "compute_wall_s": 12.247793399990769,
+      "waveform": "trombone_4.5kPa_223.75861Hz_r1.65.npz",
+      "solver_retries": [],
+      "diagnosis": {
+        "classification": "transient",
+        "channel_classifications": {
+          "cup": "ordinary_target",
+          "radiation": "transient"
+        },
+        "window_times_s": {
+          "early": [
+            0.37,
+            0.49
+          ],
+          "late": [
+            0.49,
+            0.61
+          ],
+          "attack": [
+            0.025,
+            0.145
+          ],
+          "onset": [
+            0.25,
+            0.37
+          ]
+        },
+        "windows": {
+          "early": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 230.9345531101695,
+              "subharmonic_hz": 114.14321290508897,
+              "half_to_carrier": 0.046744132642618626,
+              "r_at_1t": 0.9913480798562258,
+              "r_at_2t": 0.9983661539662737,
+              "rms_pa": 1783.5644437616788,
+              "dominant_peak_hz": 230.9345531101695,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 230.92909009965018,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9882263782152135,
+              "r_at_2t": 0.9962740019274071,
+              "rms_pa": 0.3527335696338471,
+              "dominant_peak_hz": 230.92909009965018,
+              "two_tone_hz": null
+            }
+          },
+          "late": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.19636178491464,
+              "subharmonic_hz": 115.54873820451712,
+              "half_to_carrier": 0.06719470268426068,
+              "r_at_1t": 0.9870891769864731,
+              "r_at_2t": 0.9999990329305373,
+              "rms_pa": 1920.688405216364,
+              "dominant_peak_hz": 231.19636178491464,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 231.19654276322436,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9853026373373399,
+              "r_at_2t": 0.9999945225977529,
+              "rms_pa": 0.3968029537874787,
+              "dominant_peak_hz": 231.19654276322436,
+              "two_tone_hz": null
+            }
+          },
+          "attack": {
+            "cup": {
+              "classification": "other",
+              "carrier_hz": null,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": null,
+              "r_at_2t": null,
+              "rms_pa": 311.79861063247864,
+              "dominant_peak_hz": 39.14822465426838,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "two_tones",
+              "carrier_hz": 229.0300543496386,
+              "subharmonic_hz": 112.6273819974785,
+              "half_to_carrier": 0.1611641327819018,
+              "r_at_1t": 0.6895615669479409,
+              "r_at_2t": 0.1611018036918193,
+              "rms_pa": 0.004426077624576128,
+              "dominant_peak_hz": 229.0300543496386,
+              "two_tone_hz": 39.11367128779525
+            }
+          },
+          "onset": {
+            "cup": {
+              "classification": "ordinary_target",
+              "carrier_hz": 229.0262780393141,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9999753563414794,
+              "r_at_2t": 0.9999142331697154,
+              "rms_pa": 662.7397835590485,
+              "dominant_peak_hz": 229.0262780393141,
+              "two_tone_hz": null
+            },
+            "radiation": {
+              "classification": "ordinary_target",
+              "carrier_hz": 229.01755863683897,
+              "subharmonic_hz": null,
+              "half_to_carrier": null,
+              "r_at_1t": 0.9997546327333556,
+              "r_at_2t": 0.9991120701926713,
+              "rms_pa": 0.10627973114011652,
+              "dominant_peak_hz": 229.01755863683897,
+              "two_tone_hz": null
+            }
+          }
+        }
+      }
+    }
+  ],
+  "device": "NVIDIA RTX 2000 Ada Generation"
+}
