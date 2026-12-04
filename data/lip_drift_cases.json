@@ -1,0 +1,68 @@
+{
+  "trombone": {
+    "instrument": "trombone",
+    "upper_hz": 235.949328594888,
+    "start_ratio": 0.8,
+    "changed_ratio": 0.724845032578829,
+    "pressure_kpa": 3.30540101648,
+    "rest_um": 76.1703127114,
+    "upper_q": 4.93522146952,
+    "lower_q": 3.34057238,
+    "lower_mass_ratio": 1.57728319993,
+    "seconds": 2.52,
+    "change_times_s": [
+      0.65,
+      0.93,
+      1.69,
+      1.97
+    ],
+    "attack_s": 0.014,
+    "attack_boost": 0.22,
+    "attack_decay_s": 0.027,
+    "guard": 1.9
+  },
+  "trumpet": {
+    "instrument": "trumpet",
+    "upper_hz": 489.386366088464,
+    "start_ratio": 0.88,
+    "changed_ratio": 0.789102273460851,
+    "pressure_kpa": 5.232002588512047,
+    "rest_um": 65.56365070830718,
+    "upper_q": 4.873613311887969,
+    "lower_q": 3.5809301630079764,
+    "lower_mass_ratio": 0.9800589301500585,
+    "seconds": 2.66,
+    "change_times_s": [
+      0.65,
+      0.93,
+      1.83,
+      2.11
+    ],
+    "attack_s": 0.014,
+    "attack_boost": 0.22,
+    "attack_decay_s": 0.027,
+    "guard": 1.9
+  },
+  "tuba": {
+    "instrument": "tuba",
+    "upper_hz": 118.521292407643,
+    "start_ratio": 0.74,
+    "changed_ratio": 0.6822272370671951,
+    "pressure_kpa": 5.7,
+    "rest_um": 63.077414157633,
+    "upper_q": 4.800309955247,
+    "lower_q": 3.723958628472,
+    "lower_mass_ratio": 1.778197192232,
+    "seconds": 2.52,
+    "change_times_s": [
+      0.65,
+      0.93,
+      1.69,
+      1.97
+    ],
+    "attack_s": 0.0065,
+    "attack_boost": 0.45,
+    "attack_decay_s": 0.028,
+    "guard": 2.35
+  }
+}
