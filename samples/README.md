@@ -2,7 +2,7 @@
 
 [測定結果](../docs/results/README.md)
 
-すべての WAV は 48 kHz、16 bit、モノラルです。変ロ長調（B♭メジャー）とセルパンのハ長調（Cメジャー）の音階は、A4 = 440 Hz を基準に低い音から順に演奏します。
+WAV は 48 kHz、16 bit です。トランペットの室内残響とその比較版はステレオ、ほかの音源はモノラルです。変ロ長調（B♭メジャー）とセルパンのハ長調（Cメジャー）の音階は、A4 = 440 Hz を基準に低い音から順に演奏します。
 
 ## 4オクターブの音階
 
@@ -28,6 +28,32 @@
 | [B♭管オフィクレイド](ophicleide_Bb1_Bb4_major_f_strong_attack.wav) | B♭1〜B♭4 | 26.31秒 | `python src/render_euphonium_ophicleide.py ophicleide` |
 
 3オクターブの音階は22音です。各音は初期静止状態から計算し、通常は1.08秒、最後の音は1.65秒とします。各音の後には90 msの無音を入れます。トロンボーンの3種類は表の順に生成すると、強奏版と強いアタック版で直前の版の出力ゲインを参照し、音圧レベルの差を計算できます。
+
+## トランペットの室内残響
+
+[実音B♭3〜B♭6のフォルテ音階](trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack.wav)を使い、同じ22音を異なる響きで聴き比べられます。最後の音を吹き終えた後の減衰も収録しました。
+
+| 音源 | 中音域の残響時間の設定 | 長さ |
+| --- | --- | --- |
+| [コンサートホール](room_reverb/trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack_hall.wav) | 2.0秒 | 28.84秒 |
+| [教会](room_reverb/trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack_church.wav) | 4.5秒 | 31.99秒 |
+| [3音の聴き比べ](room_reverb/trumpet_Bb4_C5_D5_dry_hall_church.wav) | 残響なし → ホール → 教会 | 19.57秒 |
+
+比較版は元の音階の8.19〜11.70秒（実音B♭4・C5・D5）を抜き出し、それぞれの響きで書き出してから0.42秒の間隔でつないでいます。ホール版は約3.93秒、教会版は約10.39秒から始まります。
+
+[残響処理](../src/room_reverb.py)では、仮想の室内インパルス応答を合成し、ベル正面1 mの放射音に音階全体を通して畳み込みます。初期反射には左右の到達時間差と強度差を与え、後期残響には高音ほど早く減衰する4帯域の雑音を使います。表の残響時間は、中音域の後期残響が60 dB減衰する時間の設定です。室内から楽器や唇へ戻る音は計算対象外です。
+
+リポジトリのルートで次のコマンドを実行すると、CPUで公開済みのモノラルWAVから2種類の全音階を再生成できます。出力先は `output/room_reverb/` です。
+
+```sh
+python src/room_reverb.py samples/trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack.wav --room hall church
+```
+
+GPUでトランペットの音階を計算するときは、次のコマンドで元の音源と2種類の残響版を `output/trumpet_bach5c/` に保存できます。どちらのコマンドでも、`--room hall` または `--room church` で片方だけを選べます。
+
+```sh
+python src/render_trumpet_bach5c.py --room hall church
+```
 
 ## トロンボーンの試聴用音源
 

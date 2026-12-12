@@ -190,5 +190,29 @@
     "frames": 1262880,
     "duration_s": 26.31,
     "sha256": "63078266e3810c15b3ca669b96473fd45125e0637a0fae7f1f9bb59b41890d67"
+  },
+  "room_reverb/trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack_hall.wav": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "frames": 1384223,
+    "duration_s": 28.837979166666667,
+    "sha256": "b77b06be7aff63cdb215fcff470649dfecb64849fbe53798b97d8afa51bd0e7a"
+  },
+  "room_reverb/trumpet_Bach5C_Bb3_Bb6_major_f_strong_attack_church.wav": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "frames": 1535327,
+    "duration_s": 31.985979166666667,
+    "sha256": "ff70bdbd6a2820c3cecfac0707236855d7889d5af1c8b67b7b0d2f34f4ee689a"
+  },
+  "room_reverb/trumpet_Bb4_C5_D5_dry_hall_church.wav": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bit_depth": 16,
+    "frames": 939550,
+    "duration_s": 19.573958333333334,
+    "sha256": "e31adbd4062e2a47996013603a6b3bd7f47e50facd77a3122ae98e61d7d1c409"
   }
 }

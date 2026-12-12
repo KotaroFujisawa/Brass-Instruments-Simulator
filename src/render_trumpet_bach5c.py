@@ -122,7 +122,7 @@ def inspect(note, trace, wave, duration):
                 sustained_window_s=[start,end])
 
 
-def render(only=None, probe=None, *, initial_check=True):
+def render(only=None, probe=None, *, initial_check=True, rooms=()):
     os.makedirs(OUT/'traces',exist_ok=True)
     overrides = json.loads(PRESET.read_text()) if PRESET.exists() else {}
     notes = settings()
@@ -176,14 +176,22 @@ def render(only=None, probe=None, *, initial_check=True):
                   bell='coupled spherical exterior; receiver at 0 deg and 1 m',
                   max_sustained_pitch_error_cents=max(abs(row['cents']) for row in rows),notes=rows)
     (OUT/'measurements.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
+    if rooms:
+        from room_reverb import write_rooms
+        write_rooms(audio*gain,AUDIO_FS,OUT,Path(WAV_NAME).stem,rooms)
 
 
 if __name__=='__main__':
+    from room_reverb import ROOMS
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--only',nargs='+',choices=[note['note'] for note in settings()])
     parser.add_argument('--probe',type=float)
     parser.add_argument('--no-initial-check',action='store_true')
+    parser.add_argument('--room',nargs='+',choices=ROOMS,default=[],
+                        help='音階全体に残響を加えたステレオWAVも出力します。')
     args = parser.parse_args()
     if args.probe is not None and not .36<=args.probe<=.8:
         parser.error('--probe duration must be between .36 s and .8 s')
-    render(args.only,args.probe,initial_check=not args.no_initial_check)
+    if args.room and (args.only or args.probe is not None):
+        parser.error('--room は全音階の書き出し時に指定してください。')
+    render(args.only,args.probe,initial_check=not args.no_initial_check,rooms=args.room)
